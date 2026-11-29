@@ -206,7 +206,7 @@ for f in sorted(glob.glob("pages_batch*_final.json")):
     hub_pages.extend(json.load(open(f)))
 
 spoke_pages = []
-for f in sorted(glob.glob("spokes_batch*_final.json")):
+for f in sorted(glob.glob("spokes_*_final.json")):
     spoke_pages.extend(json.load(open(f)))
 
 beighton = json.load(open("beighton_score_page_final.json"))
@@ -276,6 +276,13 @@ SPOKE_TO_HUB = {
     "small-fiber-neuropathy-hypermobility": ["chronic-widespread-pain-central-sensitization"],
     "sex-differences-heds-hsd-symptoms": ["joint-instability-subluxations"],
     "shoulder-instability-dislocation-hypermobility": ["joint-instability-subluxations"],
+    "urinary-frequency-nocturia-hypermobility": ["urinary-fecal-incontinence-hypermobility"],
+    "lipedema-hypermobility-overlap": ["joint-instability-subluxations"],
+    "vulvodynia-painful-sex-hypermobility": ["pelvic-organ-prolapse"],
+    "excessive-sweating-hyperhidrosis-hypermobility": ["pots-adjacent-dizziness"],
+    "wound-healing-surgery-risk-hypermobility": ["skin-fragility-easy-bruising"],
+    "patellar-instability-kneecap-dislocation-hypermobility": ["joint-instability-subluxations"],
+    "craniocervical-instability-chiari-hypermobility": ["neck-instability-cervical-pain"],
 }
 
 def esc(s):
@@ -469,7 +476,7 @@ def render_spoke(p):
     for sec in p["sections"]:
         sections_html += f'<h2>{esc(sec["heading"])}</h2>\n'
         sections_html += paras(sec["body"]) + "\n"
-    hub_slugs = SPOKE_TO_HUB.get(p["slug"], [])
+    hub_slugs = p.get("hubs") or SPOKE_TO_HUB.get(p["slug"], [])
     if hub_slugs:
         links = " &middot; ".join(f'<a href="/{s}/">{esc(hub_title.get(s, s))}</a>' for s in hub_slugs)
         bridge_html = f'<div class="bridge-box"><p class="bridge-label">Read more on the hub page</p><p>{links}</p></div>'

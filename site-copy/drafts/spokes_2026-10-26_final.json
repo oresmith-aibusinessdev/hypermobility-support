@@ -1,0 +1,51 @@
+[
+  {
+    "slug": "excessive-sweating-hyperhidrosis-hypermobility",
+    "spoke_type": true,
+    "eyebrow": "Autonomic Symptoms & hEDS/HSD",
+    "title": "Excessive Sweating (Hyperhidrosis) and Hypermobility",
+    "intro": [
+      "None of us writing this are doctors. This page collects what the published research actually says about excessive sweating in hEDS/HSD, so you have something concrete to bring to a doctor.",
+      "Sweating more than seems to make sense for the temperature or activity level involved is a common complaint in hEDS/HSD communities but rarely gets its own workup. A large, population-level study out of Israel is the first direct look at how often the two actually occur together."
+    ],
+    "sections": [
+      {
+        "heading": "How Strong Is the Link, and How Was It Measured?",
+        "body": [
+          "Zloof and colleagues published a nationwide cross-sectional study in JAMA Dermatology in 2024 covering 1,626,407 Israeli adolescents aged 16 to 19, screened before mandatory military service between 1998 and 2020. Hyperhidrosis was diagnosed by a board-certified dermatologist (defined as focal excessive sweating for at least six months without an apparent cause, impairing daily activities), and hypermobility spectrum disorder or hEDS was confirmed separately by a rheumatologist or orthopedic surgeon using generalized joint hypermobility criteria.",
+          "HSD or hEDS was present in 0.5% of the adolescents with hyperhidrosis, compared to 0.3% of those without it. That is a small-looking difference in absolute terms because both conditions are individually uncommon, but the odds ratio captures the real size of the association: 1.84 unadjusted (95% CI 1.57-2.14), essentially unchanged at 1.83 after adjusting for other factors. The association held up in both sexes and in adolescents who were otherwise healthy, not just in those with other diagnosed conditions."
+        ],
+        "stats": [
+          {
+            "num": "1.83x",
+            "label": "adjusted odds of HSD/hEDS in adolescents with hyperhidrosis vs. those without it",
+            "source": "Zloof et al., JAMA Dermatology, 2024 (n=1,626,407)"
+          }
+        ],
+        "stat_style": "single"
+      },
+      {
+        "heading": "Why Sweating and Joint Hypermobility Might Be Connected",
+        "body": [
+          "This study measured an association, not a cause, and the authors note that data connecting the two had been scarce before this. The most plausible mechanical link is the autonomic nervous system: sweating is controlled by the same sympathetic nerve pathways implicated in POTS and other dysautonomia symptoms that are already well documented in hEDS/HSD elsewhere on this site. Separate, smaller autonomic-testing studies in hEDS have found blunted or abnormal sweat-response testing (QSART) alongside other signs of sympathetic nervous system dysfunction, which fits with sweating being another autonomic symptom rather than a skin problem on its own.",
+          "This is one large study measuring one age group (adolescents, via a conscription screening program) in one country. It establishes that the association is real and consistent rather than a coincidence, but it does not by itself explain the mechanism, and it hasn't yet been replicated in adults or in other populations."
+        ],
+        "stats": [],
+        "stat_style": null
+      }
+    ],
+    "bridge_to_hub": "pots-adjacent-dizziness",
+    "action_title": "What to do with this",
+    "action_body": [
+      "If you have excessive, hard-to-explain sweating alongside joint hypermobility, it's reasonable to mention both to a doctor together rather than treating them as unrelated complaints, particularly if you also have dizziness on standing or other signs of dysautonomia covered elsewhere on this site. Hyperhidrosis on its own is a treatable condition with options ranging from prescription antiperspirants to iontophoresis to botulinum toxin injections, so it's worth raising even if the connection to hypermobility is still being worked out.",
+      "If sweating problems show up alongside other autonomic symptoms, dizziness, a racing heart on standing, temperature regulation trouble, bringing the whole pattern to an appointment rather than one symptom at a time gives a doctor a better shot at recognizing dysautonomia as the common thread."
+    ],
+    "sources": [
+      {
+        "text": "Zloof et al., 'Hyperhidrosis and Hypermobility Spectrum Disorders Among Adolescents,' JAMA Dermatology, 2024;160(5):572-573 (n=1,626,407)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38536154/"
+      }
+    ],
+    "published": "2026-10-26"
+  }
+]

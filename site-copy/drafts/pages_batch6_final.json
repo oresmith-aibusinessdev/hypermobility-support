@@ -84,6 +84,27 @@
           "The same study found that neurodivergent participants reported significantly more symptoms of orthostatic intolerance (dizziness or fainting related to standing, the same territory as POTS) and musculoskeletal pain than the comparison group. Critically, the number of hypermobile joints a person had was itself linked to how severe their dysautonomia and pain symptoms were - suggesting hypermobility is not just a coincidental extra diagnosis, but something that may actively mediate the connection between neurodivergence and these physical symptoms.",
           "What this does not mean: it does not mean hypermobility causes autism or ADHD, or the reverse. The study describes a statistical association and a possible shared mechanism involving connective tissue and the autonomic nervous system, not a simple cause-and-effect chain. Exactly why these systems are linked is still an open research question."
         ]
+      },
+      {
+        "heading": "What a 2025 Meta-Analysis Adds for Autism Specifically",
+        "body": [
+          "The Csecs study above is one data point from one sample of 109 adults. A 2025 meta-analysis in the journal Autism (Baeza-Velasco et al.) pooled 20 separate studies covering joint hypermobility, hypermobility spectrum disorder, and hEDS in autistic people specifically, rather than the combined autism/ADHD/tic-disorder group Csecs studied. Pooling across 20 independent studies gives a far more stable estimate than any single study can, which is exactly what the evidence base here was missing.",
+          "Across those 20 studies, pooled joint hypermobility prevalence in autistic people came out to 22.3%, rising to 31% when only studies that used a clinical exam rather than self-report were counted. For the stricter diagnosis of hypermobility spectrum disorder or hEDS specifically, pooled prevalence was 27.9%, rising to 39% in the clinically assessed studies. Both numbers sit well above general-population hypermobility rates and point in the same direction Csecs found, now from a much larger combined dataset.",
+          "The meta-analysis authors are upfront that heterogeneity across the pooled studies, different hypermobility criteria, different ages, different assessment methods, means the association needs confirming in more standardized research, not treating as a single settled figure. But a result that replicates in the same direction across 20 independent studies is meaningfully stronger evidence than one sample alone."
+        ],
+        "stats": [
+          {
+            "num": "22.3%",
+            "label": "pooled joint hypermobility prevalence in autistic people across 20 studies (31% in clinically assessed studies)",
+            "source": "Baeza-Velasco et al., Autism, 2025 (20 pooled studies)"
+          },
+          {
+            "num": "27.9%",
+            "label": "pooled HSD/hEDS prevalence in autistic people (39% in clinically assessed studies)",
+            "source": "Baeza-Velasco et al., Autism, 2025 (20 pooled studies)"
+          }
+        ],
+        "stat_style": "row"
       }
     ],
     "action_title": "What to do with this",
@@ -94,9 +115,15 @@
       {
         "text": "Csecs et al., 'Joint Hypermobility Links Neurodivergence to Dysautonomia and Pain,' Frontiers in Psychiatry, 2022 (n=109)",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8847158/"
+      },
+      {
+        "text": "Baeza-Velasco et al., 'Autism in the context of joint hypermobility, hypermobility spectrum disorders, and Ehlers-Danlos syndromes: A systematic review and prevalence meta-analyses,' Autism, 2025;29(8):1939-1958",
+        "url": "https://doi.org/10.1177/13623613251328059"
       }
     ],
-    "published": "2026-09-17"
+    "published": "2026-09-17",
+    "last_updated": "2026-10-26",
+    "update_note": "Added a 2025 meta-analysis of 20 studies on autism and hypermobility prevalence."
   },
   {
     "slug": "fibromyalgia-hypermobility-overlap-misdiagnosis",
@@ -452,7 +479,8 @@
         "heading": "How Common Is Early Osteoarthritis in hEDS/HSD?",
         "body": [
           "The same 2023 study of 327 hEDS/HSD patients from an Italian reference center found early osteoarthritis in 53.99% of the cohort overall - more than half. The rate rose sharply with age: in hEDS patients aged 30 or older it was found in 75.00%, compared to 41.03% of those under 30. In HSD, the pattern was even starker: 72.37% in the 30-plus group versus just 16.00% under 30.",
-          "There was no significant difference in overall rate between hEDS and HSD, meaning this appears to affect the broader hypermobility spectrum, not just the more severe diagnostic category. The likely mechanism is straightforward: joints that repeatedly sublux or move outside their normal range accumulate mechanical wear faster than stable joints do, so degenerative changes that would typically take decades to appear show up earlier."
+          "There was no significant difference in overall rate between hEDS and HSD, meaning this appears to affect the broader hypermobility spectrum, not just the more severe diagnostic category. The likely mechanism is straightforward: joints that repeatedly sublux or move outside their normal range accumulate mechanical wear faster than stable joints do, so degenerative changes that would typically take decades to appear show up earlier.",
+          "Outside hEDS/HSD specifically, general-population research on ordinary joint hypermobility paints a different picture. A 2019 analysis of 1,677 older adults in the Johnston County Osteoarthritis Project found joint hypermobility was not positively associated with multiple-joint osteoarthritis; for one definition of the condition, hypermobility was actually linked to significantly lower odds of both the radiographic and symptomatic form. That study measured ordinary joint laxity in an aging general population, not the connective-tissue disorder behind the Italian hEDS/HSD cohort above, so the two findings do not necessarily contradict each other. They point toward early osteoarthritis in hypermobility being tied to hEDS/HSD itself (repeated subluxation, abnormal collagen structure) rather than to joint laxity as an isolated trait."
         ],
         "stats": [
           {
@@ -472,9 +500,15 @@
       {
         "text": "Ritelli et al., 'Looking back and beyond the 2017 diagnostic criteria for hEDS,' American Journal of Medical Genetics Part A, 2023 (n=327)",
         "url": "https://onlinelibrary.wiley.com/doi/10.1002/ajmg.a.63426"
+      },
+      {
+        "text": "Gullo et al., 'Joint hypermobility is not positively associated with prevalent multiple joint osteoarthritis: a cross-sectional study of older adults,' BMC Musculoskeletal Disorders, 2019 (n=1,677, Johnston County Osteoarthritis Project)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6460832/"
       }
     ],
-    "published": "2026-09-17"
+    "published": "2026-09-17",
+    "last_updated": "2026-11-02",
+    "update_note": "Added a general-population cohort to separate general hypermobility from hEDS-specific findings."
   },
   {
     "slug": "osteopenia-low-bone-density-hypermobility",
@@ -500,19 +534,35 @@
           }
         ],
         "stat_style": "single"
+      },
+      {
+        "heading": "A More Direct Look: What Bone Scans Themselves Show",
+        "body": [
+          "A separate, smaller study complicates the picture above. A 2020 prospective cohort study in Osteoporosis International compared 39 women with hEDS/HSD against 43 age-matched controls using DXA and peripheral quantitative CT, which measure bone density and bone geometry directly rather than relying on osteopenia as already recorded in a patient's chart. It found no significant difference in areal or volumetric bone mineral density between the two groups. What it did find was a smaller cortical bone area, thinner cortical bone, and smaller muscle cross-sectional area in the hEDS/HSD group, along with a higher rate of prior fractures. Eight years later, when 27 of the original hEDS/HSD participants and 17 controls were re-scanned, those bone measurements had stayed stable in both groups, though muscle density had dropped further in the hEDS/HSD group.",
+          "The two studies aren't measuring the same thing, so they don't flatly contradict each other: the 2023 cohort is reporting osteopenia as a clinical diagnosis already in each patient's record, while the 2020 cohort directly scanned a smaller, all-female sample and looked at bone geometry rather than just density. The honest summary is that the picture is not settled. Something about bone and muscle structure does look different in hEDS/HSD, and the fracture rate is higher, but whether that shows up as low bone density on a standard DXA report, the way it would in typical age-related bone loss, is not something either study alone can answer. The higher fracture rate despite normal bone density in the 2020 study suggests bone size and shape may matter as much as bone mineral content here."
+        ],
+        "stats": [],
+        "stat_style": null
       }
     ],
     "action_title": "What to do with this",
     "action_body": [
-      "If you are a woman with hEDS or HSD, particularly if you are 30 or older, this research supports asking a doctor about a bone density scan (DEXA) earlier than you might otherwise expect to need one, rather than waiting until the postmenopausal age range where bone density screening is typically recommended by default. This is a reasonable, low-cost, low-risk test to ask about, and catching low bone density early opens up more options for managing it than catching it after a fracture."
+      "If you are a woman with hEDS or HSD, particularly if you are 30 or older, this research supports asking a doctor about a bone density scan (DEXA) earlier than you might otherwise expect to need one, rather than waiting until the postmenopausal age range where bone density screening is typically recommended by default. This is a reasonable, low-cost, low-risk test to ask about, and catching low bone density early opens up more options for managing it than catching it after a fracture.",
+      "It's also worth asking what a normal DEXA result would and wouldn't tell you. The 2020 study found hEDS/HSD patients fractured more often despite normal bone density, which points to bone size and muscle mass as part of the picture too, not just the density number on the report."
     ],
     "sources": [
       {
         "text": "Ritelli et al., 'Looking back and beyond the 2017 diagnostic criteria for hEDS,' American Journal of Medical Genetics Part A, 2023 (n=327)",
         "url": "https://onlinelibrary.wiley.com/doi/10.1002/ajmg.a.63426"
+      },
+      {
+        "text": "Banica et al., 'Higher fracture prevalence and smaller bone size in patients with hEDS/HSD - a prospective cohort study,' Osteoporosis International, 2020;31(5):849-856",
+        "url": "https://link.springer.com/article/10.1007/s00198-019-05269-z"
       }
     ],
-    "published": "2026-09-17"
+    "published": "2026-09-17",
+    "last_updated": "2026-10-12",
+    "update_note": "Added a second study (Banica et al., 2020) that found no bone density difference but more fractures."
   },
   {
     "slug": "disc-herniation-hypermobility",
@@ -528,7 +578,8 @@
         "heading": "How Common Is Disc Herniation in hEDS/HSD?",
         "body": [
           "The same 2023 study of 327 hEDS/HSD patients found disc hernias or protrusions in 53.99% of the cohort overall - just over half. The rate was higher in hEDS (65.52%) than HSD (46.03%), and rose sharply with age in both groups: 81.25% of hEDS patients aged 30 or older had this finding, compared to 46.15% of those under 30. In HSD, the jump was even larger: 67.11% at 30-plus versus just 14.00% under 30.",
-          "This fits the same mechanical pattern discussed on the back pain and spinal instability page elsewhere on this site: connective tissue that provides less consistent support to the spine puts more strain on the discs between vertebrae over time. This study documented how often disc herniation appears, not whether it is more or less severe in hEDS/HSD compared to the general population when it does occur."
+          "This fits the same mechanical pattern discussed on the back pain and spinal instability page elsewhere on this site: connective tissue that provides less consistent support to the spine puts more strain on the discs between vertebrae over time. This study documented how often disc herniation appears, not whether it is more or less severe in hEDS/HSD compared to the general population when it does occur.",
+          "The same pattern shows up for disc-related spine findings generally. A pooled 2019 analysis of 5,072 adults across three general-population osteoarthritis cohorts, including the Johnston County Osteoarthritis Project, found no association between joint hypermobility and either chronic low back pain or lumbar spine osteoarthritis once age, sex, and other factors were accounted for. No study has directly compared disc herniation rates between hEDS/HSD and the general population using matched imaging criteria, but alongside the osteoarthritis research covered elsewhere on this site, this is a second case where ordinary joint laxity in the general population does not track with the spine findings seen in the hEDS/HSD cohort above, which again points toward the underlying connective-tissue disorder as the more likely driver rather than joint mobility by itself."
         ]
       }
     ],
@@ -540,9 +591,15 @@
       {
         "text": "Ritelli et al., 'Looking back and beyond the 2017 diagnostic criteria for hEDS,' American Journal of Medical Genetics Part A, 2023 (n=327)",
         "url": "https://onlinelibrary.wiley.com/doi/10.1002/ajmg.a.63426"
+      },
+      {
+        "text": "Goode et al., 'Relationship of joint hypermobility with low back pain and lumbar spine osteoarthritis,' BMC Musculoskeletal Disorders, 2019 (n=5,072 pooled across three general-population cohorts)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6456963/"
       }
     ],
-    "published": "2026-09-17"
+    "published": "2026-09-17",
+    "last_updated": "2026-11-02",
+    "update_note": "Added a general-population cohort that found no link between hypermobility and lumbar osteoarthritis, for contrast."
   },
   {
     "slug": "pregnancy-birth-complications-hypermobility",
