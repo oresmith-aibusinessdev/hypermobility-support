@@ -240,6 +240,30 @@ def conf_bucket(slug):
 hub_title = {p["slug"]: p["title"] for p in hub_pages}
 hub_title["beighton-score-self-assessment"] = beighton["title"]
 
+# Cross-links between pages that answer neighbouring search queries (both directions).
+RELATED_PAIRS = [
+    ("celiac-disease-hypermobility-link", "irritable-bowel-syndrome-ibs-hypermobility"),
+    ("digestive-issues-gi-dysmotility", "irritable-bowel-syndrome-ibs-hypermobility"),
+    ("urinary-fecal-incontinence-hypermobility", "pelvic-organ-prolapse"),
+    ("urinary-fecal-incontinence-hypermobility", "pregnancy-pelvic-girdle-pain-postpartum"),
+    ("cold-discolored-hands-feet-raynauds-hypermobility", "heds-pots-mcas-trifecta"),
+    ("blue-tinted-eye-whites-hypermobility", "high-palate-crowded-teeth-hypermobility"),
+    ("unexplained-stretch-marks-hypermobility", "why-do-i-bruise-so-easily"),
+    ("why-do-i-bruise-so-easily", "skin-fragility-easy-bruising"),
+    ("why-does-my-ear-feel-blocked-or-plugged", "jaw-pain-tmj-hypermobility"),
+    ("tension-headaches-that-wont-go-away", "neck-instability-cervical-pain"),
+    ("tendinitis-bursitis-plantar-fasciitis-hypermobility", "foot-ankle-instability-gait"),
+    ("tendinitis-bursitis-plantar-fasciitis-hypermobility", "why-do-i-keep-spraining-the-same-ankle"),
+    ("elongated-uvula-hypermobility", "high-palate-crowded-teeth-hypermobility"),
+    ("elongated-uvula-hypermobility", "beighton-score-self-assessment"),
+    ("beighton-score-self-assessment", "child-growing-pains-hypermobility"),
+    ("beighton-score-self-assessment", "always-been-double-jointed-is-that-real"),
+]
+RELATED = {}
+for _a, _b in RELATED_PAIRS:
+    RELATED.setdefault(_a, []).append(_b)
+    RELATED.setdefault(_b, []).append(_a)
+
 SPOKE_TO_HUB = {
     "tension-headaches-that-wont-go-away": ["neck-instability-cervical-pain", "chronic-migraines-headaches"],
     "why-do-i-bruise-so-easily": ["skin-fragility-easy-bruising"],
@@ -290,18 +314,32 @@ def paras(items):
 # Hand-written search snippets (CTR). Each states a figure the page itself cites.
 META_OVERRIDES = {
     "high-palate-crowded-teeth-hypermobility": "A high arched palate with crowded teeth is one of 12 features in the 2017 hEDS criteria. What it counts toward and how common it is (52.4%).",
-    "celiac-disease-hypermobility-link": "A 2016 Swedish study of 28,631 people with celiac disease found a 49% higher risk of EDS or hypermobility syndrome. What it does and does not show.",
+    "celiac-disease-hypermobility-link": "Hypermobility and celiac (coeliac) disease: a 2016 Swedish study of 28,631 people with celiac found a 49% higher risk of EDS or hypermobility syndrome.",
     "asthma-allergies-airway-hypermobility": "People with EDS had 3.1 times the odds of asthma symptoms in one study. What the research says about asthma, allergies, and airways in hypermobility.",
     "fatigue-post-exertional-crash": "74% of one hEDS group had orthostatic intolerance. What research says about fatigue, post-exertional crashes, and pacing in hEDS/HSD.",
-    "unexplained-stretch-marks-hypermobility": "Unexplained stretch marks are a minor sign in the 2017 hEDS criteria. What is backed by research, and what is not.",
-    "why-does-my-ear-feel-blocked-or-plugged": "In a study of 141 children with EDS, 23% had documented hearing loss. What research does and does not show about blocked, plugged ears.",
-    "tension-headaches-that-wont-go-away": "Tension headaches that won't lift may involve the neck. In one survey 66% of hypermobile patients reported headache or neck pain, 53% both.",
-    "blue-tinted-eye-whites-hypermobility": "Light blue sclerae (whites of the eyes) appeared in 79.81% of 327 hEDS/HSD patients in a 2023 study. What the research says.",
+    "unexplained-stretch-marks-hypermobility": "Hypermobility and stretch marks: unexplained striae are a minor sign in the 2017 hEDS criteria. What is backed by research, and what is not.",
+    "why-does-my-ear-feel-blocked-or-plugged": "Ears always clogged? In a study of 141 children with EDS, 23% had documented hearing loss. What research does and does not show.",
+    "tension-headaches-that-wont-go-away": "Tension headache every day for months? It may involve the neck: 66% of hypermobile patients in one survey reported headache or neck pain, 53% both.",
+    "blue-tinted-eye-whites-hypermobility": "Blue sclera in hEDS/HSD: light blue sclerae (whites of the eyes) appeared in 79.81% of 327 patients in a 2023 study. What the research says.",
     "adhd-autism-hypermobility-link": "In one study, 51% of neurodivergent adults had hypermobility vs 20% in the general population. What research says about ADHD, autism, and hypermobility.",
-    "cold-discolored-hands-feet-raynauds-hypermobility": "Raynaud's, acrocyanosis and livedo signs combined appeared in 30.99% of 327 hEDS/HSD patients. What research shows about cold, discolored hands.",
+    "cold-discolored-hands-feet-raynauds-hypermobility": "Hypermobility and cold hands and feet: Raynaud's, acrocyanosis and livedo signs combined appeared in 30.99% of 327 hEDS/HSD patients.",
+    "urinary-fecal-incontinence-hypermobility": "Fecal incontinence in 14.9% of 148 women with hypermobility vs about 2.2% in the general population; urinary 68.9% vs about 30%. What the research shows.",
+    "digestive-issues-gi-dysmotility": "GI motility disorders in hEDS/HSD: 62.3% of 218 hEDS patients had a GI symptom at diagnosis, and 76.2% of the 42 tested showed dysmotility.",
+    "why-do-i-bruise-so-easily": "Why do hypermobile people bruise easily? A 2023 JAAD review of 140 studies and 839 patients found easy bruising across Ehlers-Danlos subtypes.",
+    "tendinitis-bursitis-plantar-fasciitis-hypermobility": "Can hypermobility cause plantar fasciitis, tendinitis or bursitis? In 327 hEDS/HSD patients the soft-tissue injury rate rose with age: 64.58% at 30+ vs 38.46% under 30.",
+    "beighton-score-self-assessment": "Beighton score cutoffs by age: 6+ of 9 in children before puberty, 5+ in adults, 4+ over 50. How to do the five maneuvers and score yourself.",
+    "elongated-uvula-hypermobility": "A longer-than-normal uvula was found in 32.39% of 327 hEDS/HSD patients, about one in three, in a 2023 study. What the research does and does not show.",
     "foot-ankle-instability-gait": "Hypermobile ankles change how you walk. Research on gait, balance training, footwear, orthotics and braces in hEDS/HSD, and what is proven.",
     "neck-instability-cervical-pain": "Hypermobile neck: 66% of hypermobility patients report headache or neck pain. What research says about cervical instability, collars, and warning signs.",
 }
+
+PAGE_TITLE = {p["slug"]: p["title"] for p in [beighton] + hub_pages + spoke_pages}
+
+def render_related(slug):
+    links = " &middot; ".join(f'<a href="/{s}/">{esc(PAGE_TITLE[s])}</a>' for s in RELATED.get(slug, []))
+    if not links:
+        return ""
+    return f'<div class="bridge-box"><p class="bridge-label">Related reading</p><p>{links}</p></div>'
 
 def meta_desc(intro_list, limit=155):
     text = " ".join(intro_list)
@@ -434,6 +472,7 @@ def render_hub(p):
       <div class="note">{paras(p["intro"])}</div>
       <div class="body">
         {sections_html}
+        {render_related(p["slug"])}
         <div class="action-box" style="background:{bg};">
           <h2>{esc(p["action_title"])}</h2>
           {paras(p["action_body"])}
@@ -484,6 +523,7 @@ def render_spoke(p):
       <div class="body">
         {sections_html}
         {bridge_html}
+        {render_related(p["slug"])}
         <div class="action-box" style="background:#F1EAD6;">
           <h2>{esc(p["action_title"])}</h2>
           {paras(p["action_body"])}
@@ -527,6 +567,7 @@ def render_beighton(p):
       <div class="note">{paras(p["intro"])}</div>
       <div class="body">
         {sections_html}
+        {render_related(p["slug"])}
         <div class="action-box" style="background:{bg};">
           <h2>{esc(p["action_title"])}</h2>
           {paras(p["action_body"])}
