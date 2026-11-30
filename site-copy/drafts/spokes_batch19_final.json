@@ -1,0 +1,102 @@
+[
+  {
+    "slug": "idiopathic-intracranial-hypertension-hypermobility",
+    "spoke_type": true,
+    "eyebrow": "Intracranial Pressure & hEDS/HSD",
+    "title": "Severe Headaches and Intracranial Pressure: Idiopathic Intracranial Hypertension in Hypermobility",
+    "intro": [
+      "None of us writing this are doctors. This page collects what the published research actually says about idiopathic intracranial hypertension (IIH) in hEDS/HSD, so you have something concrete to bring to a doctor.",
+      "IIH is a condition where the pressure of the fluid surrounding the brain and spinal cord runs higher than it should, without an obvious cause like a tumor or blood clot. It classically shows up as severe, persistent headache, sometimes with vision changes, in young women with obesity. A small but growing body of case reports and single-center research describes it turning up in hEDS/HSD patients who don't fit that typical profile."
+    ],
+    "sections": [
+      {
+        "heading": "A Documented but Narrow Pattern",
+        "body": [
+          "A 2024 retrospective review from Wake Forest School of Medicine's neurosurgery department (Midtlien et al., Frontiers in Neurology) examined 86 patients drawn from a database of people evaluated for cerebral venous outflow and connective tissue problems. Most were young, non-obese women; 55% carried a diagnosis of Ehlers-Danlos syndrome specifically, and 38.4% had documented joint hypermobility. The single most common associated finding in this group was IIH, present in 75.6% of the cohort, alongside POTS (55.8%), cerebrospinal fluid leaks (51.2%), and broader dysautonomia (45.3%).",
+          "That 75.6% figure describes one specialty referral database, not a random sample of everyone with hEDS or HSD, so it is not a population prevalence estimate. What it shows is a recognizable clinical cluster at one referral center. The authors also noted these patients often reported headache severity comparable to classic IIH cases despite measuring lower spinal fluid pressure on lumbar puncture, which they suggest may mean connective tissue differences make some patients more sensitive to pressure changes that wouldn't register as severe in a typical patient."
+        ],
+        "stats": [
+          {
+            "num": "75.6%",
+            "label": "of patients referred to one connective-tissue/venous-outflow clinic had IIH",
+            "source": "Midtlien et al., Frontiers in Neurology, 2024 (n=86)"
+          }
+        ],
+        "stat_style": "single"
+      },
+      {
+        "heading": "Case Reports Add a Second, Independent Signal",
+        "body": [
+          "A separate 2025 case series in the Journal of Neurology describes three women with Ehlers-Danlos syndrome who developed features of IIH, none of whom had the papilledema (optic nerve swelling) doctors usually look for to confirm the diagnosis. The authors propose IIH as a rare manifestation of EDS and suggest that more pliable connective tissue in the membranes surrounding the brain might let some patients tolerate higher pressure without the visible sign clinicians typically rely on, meaning standard screening could miss cases in this population.",
+          "Taken together, this is early-stage, small-sample evidence: one single-center retrospective review and one three-patient case series, not a large or random cohort. It's specific and real enough to be worth naming to a doctor, but it should not be read as settled science about how common IIH is in hEDS/HSD generally."
+        ],
+        "stats": [],
+        "stat_style": null
+      }
+    ],
+    "bridge_to_hub": "chronic-migraines-headaches",
+    "action_title": "What to do about it",
+    "action_body": [
+      "If you have persistent, severe headaches that haven't responded to usual treatment, especially alongside any vision changes (blurring, double vision, dark spots, or a pulsing sound in the ears), ask a doctor whether IIH should be considered, and mention your hypermobility or EDS diagnosis explicitly. Standard screening for IIH often leans on finding papilledema during an eye exam; the case series above suggests that sign can be absent in hypermobile patients even with elevated pressure, so a normal eye exam alone may not be enough to rule it out if other symptoms persist.",
+      "This remains an uncommon finding overall, and most headaches in hEDS/HSD will trace back to the neck and migraine mechanisms covered on our other headache pages. But if headaches are severe, persistent, and unexplained by those more common causes, IIH is a specific, testable possibility worth raising by name with a neurologist."
+    ],
+    "sources": [
+      {
+        "text": "Midtlien et al., 'Characterizing a new clinical phenotype: the co-existence of cerebral venous outflow and connective tissue disorders,' Frontiers in Neurology, 2024;14:1305972 (n=86)",
+        "url": "https://doi.org/10.3389/fneur.2023.1305972"
+      },
+      {
+        "text": "'Idiopathic intracranial hypertension and Ehlers-Danlos syndrome: a case series,' Journal of Neurology, 2025;272(10):673 (n=3)",
+        "url": "https://doi.org/10.1007/s00415-025-13416-2"
+      }
+    ],
+    "published": "2026-11-30"
+  },
+  {
+    "slug": "poor-balance-proprioception-hypermobility",
+    "spoke_type": true,
+    "eyebrow": "Proprioception & hEDS/HSD",
+    "title": "Why Clumsiness and Poor Balance Are Common in Hypermobility",
+    "intro": [
+      "None of us writing this are doctors. This page collects what the published research actually says about proprioception, your sense of where your own joints are in space without looking, in hEDS/HSD, so you have something concrete to bring to a doctor.",
+      "Bumping into doorframes, misjudging a step, dropping cups, or needing to glance at a hand to know exactly where it is: this usually gets written off as ordinary clumsiness. In hypermobile joints, there's a measured, physical reason some of this happens more often, and it's distinct from joint instability itself."
+    ],
+    "sections": [
+      {
+        "heading": "What the Research Measures, and What It Finds",
+        "body": [
+          "Joint position sense, the ability to tell where a joint is without looking at it, has been tested directly in hEDS. A 2010 study in Clinical Rheumatology (Rombaut et al.) compared 32 women with EDS type III (the hypermobility type, under the older Villefranche classification) against 32 age- and sex-matched controls, testing how accurately each group could return the knee and shoulder to a previously felt angle. After adjusting for physical activity levels, the EDS group showed significantly worse knee repositioning accuracy than controls (p=0.018). Shoulder position sense and a separate vibration-perception test did not differ significantly between the groups, so the deficit wasn't uniform across every joint tested.",
+          "A separate study (Clayton, Jones & Henriques, SpringerPlus, 2015) tested hand position sense differently: instead of asking people to reposition a joint from memory, it asked them to judge where their own hand was relative to visible reference points. People with EDS were, on average, about as accurate as controls, but noticeably less precise and consistent from one trial to the next, and that imprecision got worse as joint hypermobility severity increased. The authors' interpretation is that the problem isn't a fixed, biased misjudgment of where the joint is; it's that the position signal coming from the joint itself is noisier and less reliable. That would fit a pattern of inconsistent clumsiness, misjudging a step some days and not others, rather than a stable, repeatable error."
+        ],
+        "stats": [],
+        "stat_style": null
+      },
+      {
+        "heading": "Why This Matters Beyond 'Being Clumsy'",
+        "body": [
+          "Proprioception isn't just about avoiding stubbed toes. It feeds into how the nervous system decides how much muscle tension to apply around a joint to keep it stable during ordinary movement. A joint that already has loose ligaments and an unreliable position sense on top of that has two separate reasons to be harder to control, not one. That's part of why strengthening programs for hEDS/HSD are increasingly built to include balance and joint-position retraining, not resistance training alone.",
+          "Neither study above is large, and both are now more than a decade old, so the specific percentages and p-values shouldn't be treated as a final word. But the direction of the effect has held up across different joints and different testing methods in more than one research group, which is firmer footing than a single isolated finding."
+        ],
+        "stats": [],
+        "stat_style": null
+      }
+    ],
+    "bridge_to_hub": "joint-instability-subluxations",
+    "action_title": "What to do about it",
+    "action_body": [
+      "If clumsiness, frequent stumbling, or trouble judging where a limb is without looking has been written off as ordinary awkwardness, it's worth mentioning to a physical therapist alongside any joint hypermobility history. Balance and joint-position (proprioceptive) retraining is a distinct skill from general strengthening, and a PT experienced with hEDS/HSD can test and target it specifically rather than assuming strength training alone will fix it.",
+      "This isn't a safety-critical symptom on its own, but it's relevant context if you're also working on fall prevention or rehab after a joint injury, since an unreliable sense of joint position can make it harder to catch a joint before it buckles or subluxes."
+    ],
+    "sources": [
+      {
+        "text": "Rombaut et al., 'Joint position sense and vibratory perception sense in patients with Ehlers-Danlos syndrome type III (hypermobility type),' Clinical Rheumatology, 2010;29(3):289-295 (n=32 vs. 32 controls)",
+        "url": "https://doi.org/10.1007/s10067-009-1320-y"
+      },
+      {
+        "text": "Clayton, Jones & Henriques, 'Proprioceptive precision is impaired in Ehlers-Danlos syndrome,' SpringerPlus, 2015;4:323",
+        "url": "https://doi.org/10.1186/s40064-015-1089-1"
+      }
+    ],
+    "published": "2026-11-30"
+  }
+]
