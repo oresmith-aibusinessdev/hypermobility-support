@@ -276,6 +276,8 @@ SPOKE_TO_HUB = {
     "small-fiber-neuropathy-hypermobility": ["chronic-widespread-pain-central-sensitization"],
     "sex-differences-heds-hsd-symptoms": ["joint-instability-subluxations"],
     "shoulder-instability-dislocation-hypermobility": ["joint-instability-subluxations"],
+    "idiopathic-intracranial-hypertension-hypermobility": ["chronic-migraines-headaches", "pots-adjacent-dizziness"],
+    "poor-balance-proprioception-hypermobility": ["joint-instability-subluxations", "foot-ankle-instability-gait"],
 }
 
 def esc(s):

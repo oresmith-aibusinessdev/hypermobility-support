@@ -37,12 +37,19 @@
         ],
         "stats": [],
         "stat_style": null
+      },
+      {
+        "heading": "A Larger 2025 Study Confirms the Pattern, With More Detail on the Autonomic Side",
+        "body": [
+          "A 2025 retrospective case-control study out of Brigham and Women's Faulkner Hospital, covering patients seen between 2016 and 2023, analyzed 270 hEDS patients against 29 healthy controls, by far the largest cohort looked at for this question so far. Small fiber neuropathy was found in 64% of the hEDS group using structural skin-biopsy criteria alone, and in 82% when structural and functional testing were combined, figures in the same range as the earlier Igharo and Fernandez studies above despite a far bigger sample.",
+          "The same cohort also underwent tilt testing, and 90% showed some degree of autonomic failure, described by the authors as widespread but mild. Reduced orthostatic cerebral blood flow velocity was common and was linked to symptoms of cerebral hypoperfusion (the lightheadedness and brain fog that can come with standing). This adds detail to the SFN-POTS overlap noted above: it is not just that small fiber damage and orthostatic intolerance tend to occur in the same patients, but that autonomic and cerebrovascular measurements track together with nerve fiber findings in a large, more recent sample. It's still a retrospective, single-center study, so it can describe an association but not prove what causes what."
+        ]
       }
     ],
     "bridge_to_hub": "chronic-widespread-pain-central-sensitization",
     "action_title": "What to do about it",
     "action_body": [
-      "If you have burning, prickling, numb, or otherwise abnormal skin sensations, especially if a standard nerve conduction study came back normal, it's worth asking a neurologist specifically about small fiber neuropathy testing. A skin punch biopsy to measure intraepidermal nerve fiber density is the diagnostic standard used in both studies above, and quantitative sensory testing is a non-invasive complementary option some clinics offer.",
+      "If you have burning, prickling, numb, or otherwise abnormal skin sensations, especially if a standard nerve conduction study came back normal, it's worth asking a neurologist specifically about small fiber neuropathy testing. A skin punch biopsy to measure intraepidermal nerve fiber density is the diagnostic standard used in the studies above, and quantitative sensory testing is a non-invasive complementary option some clinics offer.",
       "If you already have a POTS diagnosis alongside unexplained numbness or burning, mentioning the SFN-POTS overlap found in this research is a reasonable way to ask whether the two might be connected rather than being treated as two unrelated problems."
     ],
     "sources": [
@@ -53,9 +60,15 @@
       {
         "text": "Fernandez et al., 'Small fiber neuropathy in hypermobile Ehlers Danlos syndrome/hypermobility spectrum disorder,' Journal of Internal Medicine, 2022;292(6):957-960 (n=79)",
         "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/joim.13539"
+      },
+      {
+        "text": "Novak et al., 'Hypermobile Ehlers-Danlos Syndrome: Cerebrovascular, Autonomic and Neuropathic Features,' American Journal of Medicine Open, 2025;10:100111 (n=270 vs. 29 controls)",
+        "url": "https://doi.org/10.1016/j.ajmo.2025.100111"
       }
     ],
-    "published": "2026-10-02"
+    "last_updated": "2026-11-30",
+    "published": "2026-10-02",
+    "update_note": "Added a larger 2025 case-control study (n=270) confirming SFN prevalence and adding autonomic/cerebrovascular detail."
   },
   {
     "slug": "sex-differences-heds-hsd-symptoms",
