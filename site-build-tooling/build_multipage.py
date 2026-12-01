@@ -115,6 +115,20 @@ PRODUCTS = {
             "rating": "4.5", "reviews": "100+",
             "url": amz("B0C91W63HY"),
         },
+        {
+            "name": "JOBST Relief 20-30 mmHg Closed Toe Compression Pantyhose",
+            "why": "A waist-high, 20-30 mmHg pantyhose style for people who prefer it to stockings; same compression range as the trials cited above. Check sizing with your clinician.",
+            "rating": "4.2", "reviews": "145",
+            "url": amz("B000GCN090"),
+        },
+    ],
+    "chronic-migraines-headaches": [
+        {
+            "name": "Therapeutica Ergonomic Cervical Pillow",
+            "why": "The cervical pillow discussed above, designed with a chiropractor for neck alignment during sleep. Evidence for pillows specifically is limited, so treat it as something to discuss with your clinician.",
+            "rating": "4.0", "reviews": "2,800+",
+            "url": amz("B015N45KDY"),
+        },
     ],
     "foot-ankle-instability-gait": [
         {
@@ -150,6 +164,12 @@ PRODUCTS = {
             "why": "Matches the medical-grade, waist-high, 20-30+ mmHg compression range used in the trials on the POTS-Adjacent Dizziness page this article references.",
             "rating": "4.5", "reviews": "100+",
             "url": amz("B0C91W63HY"),
+        },
+        {
+            "name": "JOBST Relief 20-30 mmHg Closed Toe Compression Pantyhose",
+            "why": "A waist-high, 20-30 mmHg pantyhose style for people who prefer it to stockings; same compression range as the trials on the POTS-Adjacent Dizziness page this article references.",
+            "rating": "4.2", "reviews": "145",
+            "url": amz("B000GCN090"),
         },
     ],
     "hip-instability-labral-tears-hypermobility": [
