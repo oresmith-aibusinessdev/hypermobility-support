@@ -92,16 +92,22 @@
         "heading": "How Common Are Migraines in hEDS and Hypermobility?",
         "body": [
           "Migraine is one of the most frequent clinical manifestations of hEDS. A 2024 review and an earlier 2015 review by Castori and colleagues both describe cervical instability (the neck's reduced ability to hold its own alignment because of ligament laxity) as directly linked to headache, along with vertigo and vision changes. The mechanism is straightforward: an unstable cervical spine can irritate nerves and blood vessels that feed into headache pathways, and it can also contribute to the dysautonomia many people with hEDS/HSD already deal with, which has its own headache connection.",
-          "A 2026 study out of an academic headache clinic followed 103 people with hEDS/HSD and found that among the subset who had abnormal neuroimaging, 95% also had migraine. That overlap is consistent with the idea that when something is structurally off in the head or neck, migraine tends to be part of the picture."
+          "A 2026 study out of an academic headache clinic followed 103 people with hEDS/HSD and found that among the subset who had abnormal neuroimaging, 95% also had migraine. That overlap is consistent with the idea that when something is structurally off in the head or neck, migraine tends to be part of the picture.",
+          "Those clinic-based numbers are consistent with a much larger population-level study. Zloof and colleagues looked at active migraine, defined as at least one attack a month, across 1,627,345 Israeli adolescents medically screened before mandatory military service between 1998 and 2020. Adolescents with HSD or hEDS had active migraine at a rate of 6.5%, compared to 3.2% of adolescents without hypermobility, more than double (unadjusted odds ratio 2.16, 95% CI 1.90-2.45; adjusted odds ratio 2.08, 95% CI 1.85-2.34). The association held up in both sexes and across sensitivity analyses, which is a different kind of evidence than a single specialty clinic's patients: a whole-population screening sample avoids much of the referral bias that comes from studying people who already sought out an EDS specialist."
         ],
         "stats": [
           {
             "num": "95%",
             "label": "of hEDS/HSD patients with abnormal neuroimaging also had migraine",
             "source": "Academic headache-clinic study, n=103, 2026"
+          },
+          {
+            "num": "2.16x",
+            "label": "higher odds of active migraine in adolescents with HSD/hEDS vs. peers without it (6.5% vs. 3.2%)",
+            "source": "Zloof et al., Headache, 2023 (n=1,627,345)"
           }
         ],
-        "stat_style": "single"
+        "stat_style": "row"
       },
       {
         "heading": "Migraine Treatments That Target the Cervical-Vascular Link",
@@ -138,10 +144,16 @@
       {
         "text": "Academic headache-clinic study, n=103, 2026: migraine prevalence among hEDS/HSD patients with abnormal neuroimaging",
         "url": "https://pubmed.ncbi.nlm.nih.gov/41745718/"
+      },
+      {
+        "text": "Zloof et al., 'Hypermobility spectrum disorders and active migraine in Israeli adolescents: A nationwide study,' Headache, 2023;63(7):934-941 (n=1,627,345)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37313588/"
       }
     ],
     "has_product": true,
-    "published": "2026-09-17"
+    "published": "2026-09-17",
+    "last_updated": "2026-10-26",
+    "update_note": "Added a 2023 nationwide study of 1.6 million Israeli adolescents on migraine prevalence."
   },
   {
     "slug": "chronic-back-pain-spinal-instability",
@@ -179,14 +191,14 @@
       {
         "heading": "Newer Approaches to Hypermobile Spinal Instability",
         "body": [
-          "Whole-body vibration (WBV) plates have real evidence behind them for chronic low back pain in the general population. A 2019 meta-analysis of 16 randomized controlled trials, and a separate 2019 RCT of 89 people, found WBV outperformed general exercise for reducing low back pain. That's a solid body of general-population evidence.",
+          "Whole-body vibration (WBV) plates have some evidence behind them for chronic musculoskeletal pain in the general population, though it's more mixed than a simple headline would suggest. A 2019 systematic review and meta-analysis pooled 16 randomized controlled trials of WBV covering chronic low back pain, knee osteoarthritis, and fibromyalgia, and reported a small reduction in pain overall, with the clearest subgroup benefit in knee osteoarthritis and chronic low back pain specifically; later reviews citing this meta-analysis describe the pooled effect as statistically significant but modest in size. A separate 2019 RCT of 89 people with non-specific chronic low back pain compared 12 weeks of WBV training against a general exercise program and found the vibration group had significantly greater improvement in pain and disability scores.",
           "What doesn't exist yet is hEDS-specific evidence for WBV. Nobody has run the trial that tests whether the same benefit holds in a population where the spine's underlying stability problem is different in kind: ligament laxity rather than the deconditioning or mechanical strain that shows up in typical low back pain. Extending the general-population result to hEDS/HSD is a reasonable, cautious hypothesis. It is not a proven one, and it shouldn't be presented as if it were."
         ],
         "stats": [
           {
             "num": "89",
-            "label": "people in an RCT where WBV outperformed general exercise for low back pain (general population, not hEDS-specific)",
-            "source": "RCT, n=89, 2019"
+            "label": "people in an RCT where 12 weeks of WBV outperformed general exercise for chronic low back pain (general population, not hEDS-specific)",
+            "source": "Wang et al., Clinical Rehabilitation, 2019"
           }
         ],
         "stat_style": "single"
@@ -203,15 +215,17 @@
         "url": "https://link.springer.com/article/10.1007/s00296-017-3713-6"
       },
       {
-        "text": "Meta-analysis of 16 RCTs, 2019: whole-body vibration for chronic low back pain, general population",
-        "url": "https://link.springer.com/article/10.1007/s00296-025-05964-7"
+        "text": "Dong et al., 'Whole Body Vibration Exercise for Chronic Musculoskeletal Pain: A Systematic Review and Meta-analysis of Randomized Controlled Trials,' Archives of Physical Medicine and Rehabilitation, 2019;100(11):2167-2178: meta-analysis of 16 RCTs covering chronic low back pain, knee osteoarthritis, and fibromyalgia, general population",
+        "url": "https://www.archives-pmr.org/article/S0003-9993(19)30241-2/abstract"
       },
       {
-        "text": "RCT, n=89, 2019: whole-body vibration vs. general exercise for low back pain, general population",
-        "url": null
+        "text": "Wang et al., 'Effects of whole-body vibration exercise for non-specific chronic low back pain: an assessor-blind, randomized controlled trial,' Clinical Rehabilitation, 2019;33(9):1445-1457: RCT, n=89, WBV vs. general exercise, general population",
+        "url": "https://journals.sagepub.com/doi/abs/10.1177/0269215519848076"
       }
     ],
     "has_product": true,
-    "published": "2026-09-17"
+    "published": "2026-09-17",
+    "last_updated": "2026-10-12",
+    "update_note": "Replaced two sources that had missing or mismatched links with verified ones and corrected how the meta-analysis is described."
   }
 ]

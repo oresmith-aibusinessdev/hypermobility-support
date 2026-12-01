@@ -65,6 +65,9 @@ The content loop must set these on every page it touches, or the page won't appe
 - New page: `"published": "YYYY-MM-DD"`.
 - Refreshed page (new/fixed sources, new sections): `"last_updated": "YYYY-MM-DD"` and
   `"update_note"`: one plain sentence saying what changed (no em dashes). Also shows in the page byline.
+- New spoke files are named `spokes_YYYY-MM-DD_final.json` (run date), never `spokes_batchN`, so parallel PRs
+  cannot collide. Set `"hubs": ["hub-slug", ...]` on each new spoke instead of editing `SPOKE_TO_HUB`
+  (the build prefers `hubs`; the dict stays for older spokes).
 
 ## Known gotchas
 - The reference image the 16 hand-drawn-style icons were cropped from is at:

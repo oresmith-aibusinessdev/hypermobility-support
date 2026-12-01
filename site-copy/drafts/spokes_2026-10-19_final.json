@@ -1,0 +1,56 @@
+[
+  {
+    "slug": "vulvodynia-painful-sex-hypermobility",
+    "spoke_type": true,
+    "eyebrow": "Pelvic & Sexual Health & hEDS/HSD",
+    "title": "Painful Sex and Vulvodynia in Hypermobility (hEDS/HSD)",
+    "intro": [
+      "None of us writing this are doctors. This page collects what the published research actually says about painful sex and vulvodynia in hEDS/HSD, so you have something concrete to bring to a doctor.",
+      "Painful sex gets dismissed a lot - attributed to anxiety, inexperience, or 'just relaxing more.' A large survey of women with EDS and hypermobility spectrum disorders found rates of dyspareunia and probable vulvodynia far above general-population estimates, which makes a psychological-only explanation hard to square with the data."
+    ],
+    "sections": [
+      {
+        "heading": "How Common Is Painful Sex and Vulvodynia in hEDS/HSD?",
+        "body": [
+          "A 2021 online survey (Glayzer et al., published in American Journal of Medical Genetics Part C) recruited 1,146 women with EDS or HSD through social media, averaging 38 years old. 63.7% reported dyspareunia - pain during or after penetrative sex - and 50% screened positive for probable vulvodynia on a validated screening tool. The authors compared this to a commonly cited general-population vulvodynia estimate of around 8%.",
+          "This is a self-selected online sample, not a random population survey, and 'screened positive for probable vulvodynia' is a validated questionnaire result, not a clinical diagnosis confirmed by a gynecologist - both are real limits on how precisely these numbers generalize. But a gap this size (50% versus roughly 8%) is unlikely to be fully explained by who chose to answer an online survey."
+        ],
+        "stats": [
+          {
+            "num": "63.7%",
+            "label": "of women with EDS/HSD reported dyspareunia (pain during or after sex)",
+            "source": "Glayzer et al., Am J Med Genet C Semin Med Genet, 2021 (n=1,146)"
+          },
+          {
+            "num": "50%",
+            "label": "screened positive for probable vulvodynia, vs. roughly 8% in the general population",
+            "source": "Glayzer et al., Am J Med Genet C Semin Med Genet, 2021 (n=1,146)"
+          }
+        ],
+        "stat_style": "row"
+      },
+      {
+        "heading": "What Else Showed Up Alongside It",
+        "body": [
+          "The same survey found high rates of other overlapping conditions among respondents: 40.0% reported fibromyalgia and 56.4% reported temporomandibular joint (TMJ) dysfunction. That pattern lines up with the chronic widespread pain and central sensitization research covered elsewhere on this site - painful sex in this population doesn't look like an isolated gynecological issue so much as one more site where a broader pain-sensitization pattern shows up.",
+          "The study's authors describe EDS/HSD as a plausible predisposing factor for vulvodynia given how common dyspareunia is in this group, but that's a hypothesis built on cross-sectional survey data, not a controlled trial establishing cause. This particular study did not test mechanism - it did not measure pelvic floor muscle function or connective tissue laxity directly - so treat the 'why' as an open question even though the 'how often' is reasonably well documented."
+        ],
+        "stats": [],
+        "stat_style": null
+      }
+    ],
+    "bridge_to_hub": "pelvic-organ-prolapse",
+    "action_title": "What to do about it",
+    "action_body": [
+      "If sex is painful and you have hEDS/HSD, that combination is common enough in this research to be worth describing specifically to a doctor, ideally one familiar with pelvic floor dysfunction, rather than assuming it's purely psychological or something to push through. A pelvic floor physical therapist is often a more useful first referral than defaulting straight to a psychological explanation.",
+      "This research doesn't diagnose what's causing your specific pain. What it does establish is that painful sex and a probable-vulvodynia screening result are common enough in hEDS/HSD that you are not an outlier for experiencing them, and they deserve the same direct conversation with a doctor that joint pain or fatigue would get."
+    ],
+    "sources": [
+      {
+        "text": "Glayzer et al., 'High rate of dyspareunia and probable vulvodynia in Ehlers-Danlos syndromes and hypermobility spectrum disorders: An online survey,' American Journal of Medical Genetics Part C: Seminars in Medical Genetics, 2021;187(4):599-608",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34747110/"
+      }
+    ],
+    "published": "2026-10-19"
+  }
+]
