@@ -1,0 +1,120 @@
+[
+  {
+    "slug": "craniocervical-instability-chiari-hypermobility",
+    "spoke_type": true,
+    "eyebrow": "Craniocervical Symptoms & hEDS/HSD",
+    "title": "When Neck Symptoms Point to Craniocervical Instability or Chiari Malformation, Not Just Ordinary Neck Pain",
+    "intro": [
+      "We're not doctors, and nothing here is a diagnosis or a treatment plan. This page collects what published research says about craniocervical instability (CCI) and Chiari malformation Type I alongside hEDS/HSD, so you have something specific to bring to a doctor if your symptoms go beyond ordinary neck pain.",
+      "Most people with hypermobility who have neck pain have the more common pattern covered on the neck instability page elsewhere on this site: cervical joints that move more than they should, managed with physical therapy. A much smaller group has a different, more specific problem, where the ligaments at the base of the skull and the top of the spine are loose enough to affect the brainstem and upper spinal cord directly. This page is about that narrower pattern, and about what the research on it actually shows."
+    ],
+    "sections": [
+      {
+        "heading": "How Chiari Malformation and Connective Tissue Disorders Overlap",
+        "body": [
+          "A 2007 study (Milhorat et al., Journal of Neurosurgery: Spine) prospectively evaluated 2,813 patients who already had a Chiari malformation Type I diagnosis for signs of a hereditary disorder of connective tissue (HDCT), including EDS. Of that group, 357 patients, 12.7%, met diagnostic criteria for EDS or a related HDCT. That number runs in one direction only: it says how many Chiari-I patients turned out to have a connective tissue disorder, not how many people with hEDS have Chiari malformation, which is a different and much less-studied question.",
+          "The HDCT-associated group differed from Chiari-I patients without a connective tissue disorder in specific ways: a stronger female predominance (about 8 to 1, versus about 3 to 1), more frequent lower-brainstem symptoms, and measurable differences in craniocervical anatomy on imaging, including a reduced basion-dens interval and an enlarged basion-atlas interval, findings consistent with the skull settling downward onto the spine over time."
+        ],
+        "stats": [
+          {
+            "num": "12.7%",
+            "label": "of Chiari I patients met diagnostic criteria for EDS or a related connective tissue disorder",
+            "source": "Milhorat et al., Journal of Neurosurgery: Spine, 2007 (n=2,813 Chiari I patients)"
+          }
+        ],
+        "stat_style": "single"
+      },
+      {
+        "heading": "What a Specialist Referral Cohort Looks Like, and Why That Matters",
+        "body": [
+          "A 2025 study (Ruhoy et al., Frontiers in Neurology) reviewed 717 patients referred to a single specialist center specifically for evaluation of suspected neurosurgical complications of a connective tissue disorder, between 2014 and 2023. Within that already-selected group, 460 patients, 64%, had hEDS, and 426, 59%, had Chiari I malformation. Among the hEDS patients who went on to choose surgery, 73% required craniocervical fusion specifically for instability.",
+          "Those numbers are easy to misread. This was not a general hEDS population; it was a group of people already referred to a center that evaluates exactly this kind of complication, because something beyond routine joint symptoms was already suspected. Applying a 59% Chiari rate or a 73% surgery rate to hEDS or HSD broadly would overstate the real picture by a wide margin. What the study does show is that among people who reach that specific referral point, these findings are common, which is useful context if you are already being evaluated for this, but not a reason for most people with hypermobility to expect it."
+        ],
+        "stats": [
+          {
+            "num": "73%",
+            "label": "of hEDS patients who chose surgery needed craniocervical fusion for instability, in a specialist referral cohort",
+            "source": "Ruhoy et al., Frontiers in Neurology, 2025 (n=717 referred patients)"
+          }
+        ],
+        "stat_style": "single"
+      }
+    ],
+    "bridge_to_hub": "neck-instability-cervical-pain",
+    "action_title": "What to do with this",
+    "action_body": [
+      "This page is not about ordinary neck pain, which is common in hypermobility and usually managed with physical therapy, covered on the neck instability page elsewhere on this site. It's specifically about a smaller, more severe pattern involving the brainstem and upper spinal cord. If you have hEDS or HSD and persistent symptoms that go beyond typical neck pain, especially ones that change noticeably with head position or exertion, it's reasonable to describe that pattern to a doctor and ask whether imaging aimed at the craniocervical junction, or a referral to a center that specifically evaluates this, makes sense.",
+      "Surgery for craniocervical instability is a major intervention, and the research above describes it as something considered only after other options are exhausted. Nothing here suggests most people with hEDS need this kind of evaluation; it describes what shows up in patients who were already referred because something more specific than ordinary hypermobility symptoms was suspected."
+    ],
+    "sources": [
+      {
+        "text": "Milhorat et al., 'Syndrome of occipitoatlantoaxial hypermobility, cranial settling, and Chiari malformation Type I in patients with hereditary disorders of connective tissue,' Journal of Neurosurgery: Spine, 2007 (n=2,813 Chiari I patients)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/18074684/"
+      },
+      {
+        "text": "Ruhoy et al., 'Comorbidities and neurosurgical interventions in a cohort with connective tissue disorders,' Frontiers in Neurology, 2025 (n=717 referred patients)",
+        "url": "https://doi.org/10.3389/fneur.2024.1484504"
+      }
+    ],
+    "published": "2026-12-07"
+  },
+  {
+    "slug": "flushing-hives-food-reactions-mast-cell-hypermobility",
+    "spoke_type": true,
+    "eyebrow": "Mast Cell Symptoms & hEDS/HSD",
+    "title": "Flushing, Hives, or Reactions to Food and Medications That Come and Go: Mast Cell Activation in Hypermobility",
+    "intro": [
+      "We're not doctors, and nothing here is a diagnosis or a treatment plan. This page collects what published research says about mast cell activation syndrome (MCAS) alongside hEDS/HSD and POTS, so you have something specific to bring to a doctor.",
+      "If you get unexplained flushing, hives, itching, or reactions to foods, medications, heat, or exercise that don't show up as a classic allergy on standard testing, and you also have hypermobility or POTS, there's a documented overlap worth knowing about. It's also a genuinely messy area of research: the numbers below depend heavily on which definition of MCAS a given study used, and that's worth sitting with rather than smoothing over."
+    ],
+    "sections": [
+      {
+        "heading": "The Overlap Between MCAS, POTS, and hEDS",
+        "body": [
+          "A 2021 retrospective study (Wang et al., Allergy and Asthma Proceedings) reviewed 195 medical records identified through diagnostic codes for autonomic dysfunction. Among patients who had both POTS and EDS, 31% also had MCAS, compared with 2% of patients who had neither POTS nor EDS, a statistically significant difference (odds ratio 32.46).",
+          "That's a large gap, but it comes from one retrospective chart review at a single center, and a chart review like this can't establish that any one of these conditions causes the others, only that they tend to show up together more often than chance would predict."
+        ],
+        "stats": [
+          {
+            "num": "31%",
+            "label": "of patients with both POTS and EDS also had MCAS, vs. 2% of patients with neither",
+            "source": "Wang et al., Allergy and Asthma Proceedings, 2021 (n=195 medical records)"
+          }
+        ],
+        "stat_style": "single"
+      },
+      {
+        "heading": "Why the Numbers Swing So Widely",
+        "body": [
+          "A 2025 study (Yao et al., Frontiers in Neurology) looked at 100 young patients who met criteria for POTS and tracked how the reported rate of both joint hypermobility and MCAS changed depending on which diagnostic definition was applied. Joint hypermobility ranged from 13% under strict hEDS criteria to 34% under broader hypermobility spectrum disorder criteria. MCAS ranged even more widely: 2% under the strictest consensus definition, 37% under a more permissive consensus definition, and 87% under looser clinical criteria that don't require lab confirmation.",
+          "The authors argued that overly strict definitions risk missing patients who could benefit from treatment. But a range that wide also means any single prevalence figure you read for MCAS in this population should be treated as definition-dependent, not a settled fact. Neither study here claims MCAS explains every flushing or hives episode in hypermobility; they establish that the overlap is real and common enough to ask about, not that it accounts for everything."
+        ],
+        "stats": [
+          {
+            "num": "2-87%",
+            "label": "range of reported MCAS prevalence in POTS patients, depending on which diagnostic definition was used",
+            "source": "Yao et al., Frontiers in Neurology, 2025 (n=100)"
+          }
+        ],
+        "stat_style": "single"
+      }
+    ],
+    "bridge_to_hub": "heds-pots-mcas-trifecta",
+    "action_title": "What to do with this",
+    "action_body": [
+      "If you have hypermobility and/or POTS along with recurring flushing, hives, itching, or reactions to specific foods, medications, heat, or exercise that come on quickly and pass, it's reasonable to ask a doctor or allergist about mast cell activation specifically, rather than assuming the reactions are unrelated. Workup usually involves tracking symptoms against specific triggers, and sometimes blood or urine tests timed close to a reaction, such as serum tryptase, though as the research above shows, there's real disagreement about which results should count as confirming the diagnosis.",
+      "Because reported MCAS prevalence depends so much on which definition is used, it's worth asking a clinician directly which criteria they're applying if you're told you do or don't meet them. The hEDS-POTS-MCAS trifecta page elsewhere on this site goes further into how solid the evidence is for these three conditions clustering together as a single pattern."
+    ],
+    "sources": [
+      {
+        "text": "Wang et al., 'The relationship between mast cell activation syndrome, postural tachycardia syndrome, and Ehlers-Danlos syndrome,' Allergy and Asthma Proceedings, 2021 (n=195 medical records)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33980338/"
+      },
+      {
+        "text": "Yao et al., 'Association of postural orthostatic tachycardia syndrome, hypermobility spectrum disorders, and mast cell activation syndrome in young patients; prevalence, overlap and response to therapy depends on the definition,' Frontiers in Neurology, 2025 (n=100)",
+        "url": "https://doi.org/10.3389/fneur.2025.1513199"
+      }
+    ],
+    "published": "2026-12-07"
+  }
+]

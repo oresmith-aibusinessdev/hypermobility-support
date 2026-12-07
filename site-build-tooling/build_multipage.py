@@ -320,6 +320,8 @@ SPOKE_TO_HUB = {
     "small-fiber-neuropathy-hypermobility": ["chronic-widespread-pain-central-sensitization"],
     "sex-differences-heds-hsd-symptoms": ["joint-instability-subluxations"],
     "shoulder-instability-dislocation-hypermobility": ["joint-instability-subluxations"],
+    "craniocervical-instability-chiari-hypermobility": ["neck-instability-cervical-pain"],
+    "flushing-hives-food-reactions-mast-cell-hypermobility": ["heds-pots-mcas-trifecta"],
 }
 
 def esc(s):
