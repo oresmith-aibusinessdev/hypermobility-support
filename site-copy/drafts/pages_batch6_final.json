@@ -150,7 +150,7 @@
     "has_product": false,
     "intro": [
       "Fecal incontinence and urinary incontinence are both more common in people with hypermobility than in the general population, according to a published survey of 148 women with hypermobility syndrome.",
-    "None of us writing this are doctors. This page collects what the published research actually says about incontinence in hEDS/HSD, so you have something concrete to bring to a doctor.",
+      "None of us writing this are doctors. This page collects what the published research actually says about incontinence in hEDS/HSD, so you have something concrete to bring to a doctor.",
       "Bladder or bowel leakage that started earlier in life than expected, or that seems disproportionate to childbirth or age, is a pattern documented in hypermobility research - and one that is often not connected to hypermobility at all by the people experiencing it."
     ],
     "sections": [
@@ -491,7 +491,8 @@
         "heading": "How Common Is Osteopenia in hEDS/HSD, and Who Is Affected?",
         "body": [
           "The same 2023 study of 327 hEDS/HSD patients from an Italian reference center found osteopenia (specifically non-postmenopausal osteopenia in women, or early-onset in men) in 40.85% of the cohort overall. It was more common in hEDS (52.87%) than HSD (32.54%), and increased sharply with age: 70.83% of hEDS patients aged 30 or older had it, compared to 30.77% of those under 30.",
-          "The sex difference was the most striking finding: osteopenia was found in 56.79% of hEDS females, compared to 0% of hEDS males in this cohort. A finding of exactly 0% in a real dataset is worth treating carefully - it may reflect a genuinely large sex difference, or it may partly reflect a smaller number of male patients in the study overall. Either way, this is a strong enough signal that bone density is not something to assume is irrelevant just because you are relatively young."
+          "The sex difference was the most striking finding: osteopenia was found in 56.79% of hEDS females, compared to 0% of hEDS males in this cohort. A finding of exactly 0% in a real dataset is worth treating carefully - it may reflect a genuinely large sex difference, or it may partly reflect a smaller number of male patients in the study overall. Either way, this is a strong enough signal that bone density is not something to assume is irrelevant just because you are relatively young.",
+          "Not every study agrees with the picture above. A 2025 study compared bone densitometry in 30 women with EDS, 21 with the hypermobile type and 9 with the classical type, and found no significant difference between the two subtypes in bone densitometry parameters or calcium-phosphate metabolism markers, and no association between hypermobile EDS and low bone mass (Z-score below -2) once compared directly against classical EDS. That's a much smaller sample than the 327-patient cohort above, and it compares hEDS against classical EDS rather than against the general population, so it isn't a direct contradiction of the sex-difference finding. But it's a reminder that the numbers above come from one center, and the broader question of how much hEDS itself raises bone-density risk, beyond EDS in general, isn't settled."
         ],
         "stats": [
           {
@@ -511,9 +512,14 @@
       {
         "text": "Ritelli et al., 'Looking back and beyond the 2017 diagnostic criteria for hEDS,' American Journal of Medical Genetics Part A, 2023 (n=327)",
         "url": "https://onlinelibrary.wiley.com/doi/10.1002/ajmg.a.63426"
+      },
+      {
+        "text": "Kaluza et al., 'Bone Densitometry Parameters in Females with Ehlers-Danlos Syndrome—Does the Hypermobile Subtype Increase the Risk of Low Bone Mass in Patients with Ehlers-Danlos Syndrome?,' Journal of Clinical Medicine, 2025 (n=30: 21 hEDS, 9 classical EDS)",
+        "url": "https://doi.org/10.3390/jcm14030941"
       }
     ],
-    "published": "2026-09-17"
+    "published": "2026-09-17",
+    "last_updated": "2026-12-07"
   },
   {
     "slug": "disc-herniation-hypermobility",
@@ -619,7 +625,8 @@
         "heading": "The Uncomfortable Finding: Most of This Doesn't Actually Work",
         "body": [
           "The study's own summary of this data was blunt: physiotherapy and painkillers were ineffective in most patients. That is a striking thing for a study to state directly, and it lines up with what the 'why don't my pain medications work' pattern reported elsewhere on this site actually looks like at scale - not a handful of unlucky cases, but the majority experience in a study of over 300 people.",
-          "This does not mean these treatments are worthless or should not be tried - physiotherapy and NSAIDs remain reasonable first steps, and some people clearly do get relief. It does mean that if standard pain management has not worked well for you, you are not an outlier or doing something wrong; this study suggests you are actually the more typical case in this population, which may be useful context when advocating for further evaluation or different approaches rather than more of the same."
+          "This does not mean these treatments are worthless or should not be tried - physiotherapy and NSAIDs remain reasonable first steps, and some people clearly do get relief. It does mean that if standard pain management has not worked well for you, you are not an outlier or doing something wrong; this study suggests you are actually the more typical case in this population, which may be useful context when advocating for further evaluation or different approaches rather than more of the same.",
+          "A larger, more recent study backs this up in a different population. A 2025 retrospective study of 290 patients at a Mayo Clinic hEDS/HSD clinic found that fewer than 30% reported improvement in hypermobility, joint, or muscle pain from any of 17 listed treatment modalities. Physical activity and exercise stood out as the treatment patients most often credited with helping. Physical therapy was reported to help the HSD group specifically; the same benefit wasn't reported for hEDS. Oral and topical medications made pain worse for some patients rather than better. Two clinics on different continents landing on the same basic picture, fewer than a third of patients improving on any given treatment, is a stronger signal than either study alone."
         ]
       }
     ],
@@ -631,9 +638,14 @@
       {
         "text": "Ritelli et al., 'Looking back and beyond the 2017 diagnostic criteria for hEDS,' American Journal of Medical Genetics Part A, 2023 (n=327)",
         "url": "https://onlinelibrary.wiley.com/doi/10.1002/ajmg.a.63426"
+      },
+      {
+        "text": "Mayo Clinic retrospective study, 'Treatment Modalities, Pain Response, and Referrals for Hypermobile Ehlers-Danlos Syndrome and Hypermobility Spectrum Disorders,' Mayo Clinic Proceedings: Innovations, Quality & Outcomes, 2025 (n=290)",
+        "url": "https://doi.org/10.1016/j.mayocpiqo.2025.100672"
       }
     ],
-    "published": "2026-09-17"
+    "published": "2026-09-17",
+    "last_updated": "2026-12-07"
   },
   {
     "slug": "irritable-bowel-syndrome-ibs-hypermobility",
