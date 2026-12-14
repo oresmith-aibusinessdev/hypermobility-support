@@ -84,6 +84,13 @@
           "The same study found that neurodivergent participants reported significantly more symptoms of orthostatic intolerance (dizziness or fainting related to standing, the same territory as POTS) and musculoskeletal pain than the comparison group. Critically, the number of hypermobile joints a person had was itself linked to how severe their dysautonomia and pain symptoms were - suggesting hypermobility is not just a coincidental extra diagnosis, but something that may actively mediate the connection between neurodivergence and these physical symptoms.",
           "What this does not mean: it does not mean hypermobility causes autism or ADHD, or the reverse. The study describes a statistical association and a possible shared mechanism involving connective tissue and the autonomic nervous system, not a simple cause-and-effect chain. Exactly why these systems are linked is still an open research question."
         ]
+      },
+      {
+        "heading": "A Larger 2025 Review Backs Up the Autism-Specific Link",
+        "body": [
+          "A 2025 systematic review and meta-analysis in the journal Autism pooled 20 separate studies on the autism-hypermobility connection specifically, rather than the broader neurodivergent group studied above. Among autistic people, joint hypermobility prevalence was around 31% when measured by a clinician rather than by self-report, and HSD or EDS prevalence was around 39% when clinically assessed - both well above general-population rates. The same review found autism prevalence was elevated among people already diagnosed with HSD or EDS.",
+          "This adds weight because it pools many smaller studies rather than relying on one sample. The authors were still cautious: the underlying studies varied a lot in how they measured hypermobility and who they recruited, and the review's own conclusion is that the association needs confirming in further, more consistent research, not that the question is settled."
+        ]
       }
     ],
     "action_title": "What to do with this",
@@ -94,9 +101,14 @@
       {
         "text": "Csecs et al., 'Joint Hypermobility Links Neurodivergence to Dysautonomia and Pain,' Frontiers in Psychiatry, 2022 (n=109)",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8847158/"
+      },
+      {
+        "text": "Baeza-Velasco et al., 'Autism in the context of joint hypermobility, hypermobility spectrum disorders, and Ehlers-Danlos syndromes: A systematic review and prevalence meta-analyses,' Autism, 2025 (20 studies pooled)",
+        "url": "https://doi.org/10.1177/13623613251328059"
       }
     ],
-    "published": "2026-09-17"
+    "published": "2026-09-17",
+    "last_updated": "2026-12-14"
   },
   {
     "slug": "fibromyalgia-hypermobility-overlap-misdiagnosis",
@@ -150,7 +162,7 @@
     "has_product": false,
     "intro": [
       "Fecal incontinence and urinary incontinence are both more common in people with hypermobility than in the general population, according to a published survey of 148 women with hypermobility syndrome.",
-    "None of us writing this are doctors. This page collects what the published research actually says about incontinence in hEDS/HSD, so you have something concrete to bring to a doctor.",
+      "None of us writing this are doctors. This page collects what the published research actually says about incontinence in hEDS/HSD, so you have something concrete to bring to a doctor.",
       "Bladder or bowel leakage that started earlier in life than expected, or that seems disproportionate to childbirth or age, is a pattern documented in hypermobility research - and one that is often not connected to hypermobility at all by the people experiencing it."
     ],
     "sections": [
@@ -425,6 +437,13 @@
           }
         ],
         "stat_style": "single"
+      },
+      {
+        "heading": "A Much Larger Clinic Sample Points the Same Direction",
+        "body": [
+          "A separate 2025 retrospective chart review in Orphanet Journal of Rare Diseases looked at 1,035 patients (88% female) assessed at a specialist EDS clinic in Toronto between 2019 and 2021. It found that 53% to 87% of patients reported current or past anxiety or depressive symptoms, depending on diagnostic subgroup and how the data was recorded, and that clinical interviews found higher rates of both anxiety and depression in people with generalized hypermobility spectrum disorder than in people with non-hypermobile EDS.",
+          "This study did not isolate a depression-only rate the way the PHQ-9 study above did, so it cannot be used to confirm the exact 53% figure above - the two numbers measure different things in different populations. What it does add is a second, far larger clinic sample where mood symptoms were common enough to be a routine finding rather than an outlier result from one small study."
+        ]
       }
     ],
     "action_title": "What to do with this",
@@ -435,9 +454,14 @@
       {
         "text": "Fletcher et al., 'Depressive symptoms are highly prevalent and associated with fatigue and pain catastrophizing in HSD/hEDS,' Rheumatology International, 2025 (n=59)",
         "url": "https://pubmed.ncbi.nlm.nih.gov/40293579/"
+      },
+      {
+        "text": "Slepian et al., 'Rates of mental health concerns among individuals assessed at the GoodHope Ehlers-Danlos Syndrome Clinic,' Orphanet Journal of Rare Diseases, 2025 (n=1,035)",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11829448/"
       }
     ],
-    "published": "2026-09-17"
+    "published": "2026-09-17",
+    "last_updated": "2026-12-14"
   },
   {
     "slug": "early-osteoarthritis-hypermobility",
@@ -501,6 +525,13 @@
           }
         ],
         "stat_style": "single"
+      },
+      {
+        "heading": "A 2025 Study Complicates the Picture",
+        "body": [
+          "A 2025 study in the Journal of Clinical Medicine looked specifically at whether the hypermobile EDS subtype (vs. classical EDS) raises the risk of low bone mass. In a small cohort of 30 women of reproductive age (21 with hEDS, 9 with classical EDS), the researchers found no significant difference in bone densitometry results or calcium-phosphate metabolism markers between the two subtypes, and no statistically significant increase in low-bone-mass risk tied to the hypermobile subtype specifically.",
+          "This does not cancel out the 2023 finding above - the two studies are asking different questions. The 2023 study compared hEDS/HSD patients against age-based expectations and found high rates of osteopenia overall; the 2025 study compared the hypermobile EDS subtype against the classical EDS subtype specifically, in a much smaller sample, and found the two subtypes looked similar to each other. Taken together, the honest summary is that low bone density does appear common across the EDS spectrum, but the evidence that the hypermobile subtype specifically carries extra risk beyond other EDS types is thin and not yet settled. The authors of the 2025 study still recommended regular monitoring of calcium and phosphate metabolism."
+        ]
       }
     ],
     "action_title": "What to do with this",
@@ -511,9 +542,14 @@
       {
         "text": "Ritelli et al., 'Looking back and beyond the 2017 diagnostic criteria for hEDS,' American Journal of Medical Genetics Part A, 2023 (n=327)",
         "url": "https://onlinelibrary.wiley.com/doi/10.1002/ajmg.a.63426"
+      },
+      {
+        "text": "Kaluza et al., 'Bone Densitometry Parameters in Females with Ehlers-Danlos Syndrome - Does the Hypermobile Subtype Increase the Risk of Low Bone Mass in Patients with Ehlers-Danlos Syndrome?' Journal of Clinical Medicine, 2025 (n=30)",
+        "url": "https://www.mdpi.com/2077-0383/14/3/941"
       }
     ],
-    "published": "2026-09-17"
+    "published": "2026-09-17",
+    "last_updated": "2026-12-14"
   },
   {
     "slug": "disc-herniation-hypermobility",
