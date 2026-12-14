@@ -1,0 +1,108 @@
+[
+  {
+    "slug": "rib-pain-slipping-rib-syndrome-hypermobility",
+    "spoke_type": true,
+    "eyebrow": "Chest & Joint Symptoms & hEDS/HSD",
+    "title": "Rib Pain That Clicks or Slips: Slipping Rib Syndrome in Hypermobility",
+    "intro": [
+      "None of us writing this are doctors. This page collects what the published research says about slipping rib syndrome, so you have something concrete to bring to a doctor or sports medicine specialist.",
+      "If you get a popping, clicking, or catching sensation in your lower ribs, sharp one-sided pain that comes and goes with certain movements, and it has been written off as costochondritis or a pulled muscle, slipping rib syndrome is a specific, under-recognized diagnosis worth knowing the name of. It is mechanical, not cardiac or respiratory, and it shows up disproportionately in people with joint hypermobility."
+    ],
+    "sections": [
+      {
+        "heading": "What the Largest Study on This Found",
+        "body": [
+          "A 2019 retrospective chart review in Clinical Journal of Sport Medicine (Foley et al.) looked at 362 athletes evaluated for rib pain at a pediatric sports medicine clinic between 1999 and 2014. Of those, 54 were diagnosed with slipping rib syndrome, a condition where one or more of the lower ribs (typically the 8th through 10th) becomes abnormally mobile and catches or slips against the rib above it, causing pain and sometimes an audible or palpable click.",
+          "Seventy percent of the athletes diagnosed with slipping rib syndrome were female, and most reported a gradual, one-sided onset rather than a single injury. The authors describe the typical patient as an active female with insidious unilateral pain, frequent joint hypermobility, and symptoms that persisted for a long time before diagnosis - on average more than a year (15.4 months) and more than two prior specialist visits (2.3) before the diagnosis was made.",
+          "The study also flagged a practical problem: the hooking maneuver, a simple bedside test where the clinician hooks their fingers under the affected rib margin and pulls forward to reproduce the click and pain, was used in only 38.9% of the cases reviewed, despite being the main way to diagnose this condition on exam. That is a real, documented reason this condition gets missed or mislabeled as costochondritis."
+        ],
+        "stats": [
+          {
+            "num": "70%",
+            "label": "of athletes diagnosed with slipping rib syndrome were female",
+            "source": "Foley et al., Clinical Journal of Sport Medicine, 2019 (n=54 of 362 screened)"
+          },
+          {
+            "num": "15.4 mo",
+            "label": "average time from symptom onset to diagnosis",
+            "source": "Foley et al., Clinical Journal of Sport Medicine, 2019"
+          }
+        ],
+        "stat_style": "row"
+      },
+      {
+        "heading": "Why Hypermobility Specifically Matters Here",
+        "body": [
+          "The 2019 study's own conclusion names joint hypermobility as a frequent feature of the people it diagnosed, not an incidental detail. A 2023 review in the Journal of Clinical Medicine on diagnosis and treatment of slipping rib syndrome describes the underlying mechanism as excess mobility of the costal cartilage connecting the lower ribs, which lets a rib displace and pinch the intercostal nerve against the rib above it - the same kind of excess joint and ligament laxity that drives subluxations elsewhere in hEDS/HSD.",
+          "Neither paper measures how common slipping rib syndrome is in people formally diagnosed with hEDS or HSD specifically, so the honest summary is: this is a hypermobility-associated condition documented mostly in general and athletic populations, not a hEDS-specific prevalence number. If you already know you are hypermobile and have this kind of rib pain, that connection is a reasonable thing to raise, not yet a settled statistic."
+        ]
+      }
+    ],
+    "bridge_to_hub": "joint-instability-subluxations",
+    "action_title": "What to do about it",
+    "action_body": [
+      "If you have one-sided rib pain with a clicking or catching sensation, ask specifically about slipping rib syndrome and the hooking maneuver test by name - the research above suggests this test is underused, so naming it may be necessary to get it done.",
+      "Costochondritis and slipping rib syndrome are treated differently, so getting the right one matters. Non-surgical options mentioned in the research include osteopathic manipulative treatment and topical anti-inflammatory gel, with surgical removal of the affected cartilage reserved for cases that do not improve."
+    ],
+    "sources": [
+      {
+        "text": "Foley CM, Sugimoto D, Mooney DP, Meehan WP, Stracciolini A. 'Diagnosis and Treatment of Slipping Rib Syndrome,' Clinical Journal of Sport Medicine, 2019;29(1):18-23",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29023277/"
+      },
+      {
+        "text": "Madeka et al., 'A Review of Slipping Rib Syndrome: Diagnostic and Treatment Updates to a Rare and Challenging Problem,' Journal of Clinical Medicine, 2023;12(24):7671",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10743651/"
+      }
+    ]
+  },
+  {
+    "slug": "mast-cell-food-flushing-reactions-hypermobility",
+    "spoke_type": true,
+    "eyebrow": "Mast Cell & Allergy Symptoms & hEDS/HSD",
+    "title": "Flushing, Food Reactions, and Mast Cell Activation in Hypermobility",
+    "intro": [
+      "None of us writing this are doctors. This page collects what the published research actually says about mast cell activation syndrome (MCAS) alongside hypermobility, so you have something concrete to bring to a doctor.",
+      "If you deal with flushing, hives, sudden flares after certain foods, alcohol, heat, or stress, on top of joint hypermobility and dizziness on standing, that combination has a name in the research: the overlap of MCAS, POTS, and hEDS/HSD. How common it actually is depends heavily on which diagnostic criteria get used, and that detail matters for how seriously a given result should be taken."
+    ],
+    "sections": [
+      {
+        "heading": "How Often Does MCAS Show Up Alongside POTS and EDS?",
+        "body": [
+          "A 2021 study in Allergy and Asthma Proceedings (Wang et al.) reviewed 195 medical records of patients evaluated for autonomic dysfunction. MCAS was diagnosed in about 31% of patients who had both POTS and EDS, compared with about 2% of patients who had neither. The difference was large enough that the authors reported an odds ratio of 32.46, meaning patients with both POTS and EDS were many times more likely to also carry an MCAS diagnosis.",
+          "This was a retrospective records review at a single center, which can only show association, not what causes what. It also cannot tell you how common MCAS is in people with hEDS/HSD who do not have POTS, since the comparison was built specifically around autonomic dysfunction referrals."
+        ],
+        "stats": [
+          {
+            "num": "31%",
+            "label": "MCAS prevalence in patients with both POTS and EDS, vs. ~2% with neither",
+            "source": "Wang et al., Allergy and Asthma Proceedings, 2021 (n=195)"
+          }
+        ],
+        "stat_style": "single"
+      },
+      {
+        "heading": "Why the Numbers Swing So Widely Between Studies",
+        "body": [
+          "A 2025 study in Frontiers in Neurology (Yao et al.) retrospectively reviewed 100 young patients who met criteria for POTS, and measured MCAS frequency three different ways: 2% under a strict consensus-1 definition, 37% under a more conservative consensus-2 definition, and 87% under looser clinical criteria. The same study found joint hypermobility rates ranging from 13% (strict hEDS criteria) to 34% (broader HSD criteria) depending on which definition was applied.",
+          "This is the honest reason you will see wildly different MCAS prevalence numbers quoted in different places: the diagnosis itself does not have one agreed-upon definition yet, and the rate found depends heavily on how strictly a study defines it. The authors argue that using an overly strict definition risks missing patients who would otherwise benefit from treatment - but that also means no single percentage above should be treated as the definitive answer."
+        ]
+      }
+    ],
+    "bridge_to_hub": "heds-pots-mcas-trifecta",
+    "action_title": "What to do about it",
+    "action_body": [
+      "If you have hEDS/HSD or POTS and also deal with unexplained flushing, hives, flares after specific foods or alcohol, or allergic-type symptoms without a clear allergen, this research supports asking a doctor or allergist about MCAS specifically, ideally one familiar with its overlap with dysautonomia and connective tissue conditions.",
+      "Because the diagnostic criteria for MCAS are still unsettled, it is reasonable to ask which definition a clinician is using and why, rather than treating a single negative or positive test as the final word."
+    ],
+    "sources": [
+      {
+        "text": "Wang E, Ganti T, Vaou E, Hohler A. 'The relationship between mast cell activation syndrome, postural tachycardia syndrome, and Ehlers-Danlos syndrome,' Allergy and Asthma Proceedings, 2021 (n=195)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33980338/"
+      },
+      {
+        "text": "Yao et al., 'Association of postural orthostatic tachycardia syndrome, hypermobility spectrum disorders, and mast cell activation syndrome in young patients; prevalence, overlap and response to therapy depends on the definition,' Frontiers in Neurology, 2025;16:1513199",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40352770/"
+      }
+    ]
+  }
+]
