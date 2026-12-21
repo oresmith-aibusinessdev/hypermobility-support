@@ -13,22 +13,36 @@
         "heading": "The Hypermobility Link Behind Recurrent Hernias",
         "body": [
           "A 2023 retrospective study of 327 patients from an Italian reference center, evaluating people with hypermobile Ehlers-Danlos syndrome (hEDS) or hypermobility spectrum disorders (HSD), found multiple abdominal hernias in 9.39% of the cohort. That is not a huge majority, but it is common enough, and specific enough, that abdominal hernia is one of the named minor criteria in the official diagnostic checklist for hEDS - alongside things like varicose veins and uterine or rectal prolapse.",
-          "The mechanism is the same one behind most hEDS-related structural issues: connective tissue that provides less consistent structural support, in this case in the abdominal wall, making it more prone to giving way under normal pressure. This study did not test which specific hernia locations (umbilical, inguinal, incisional) are most common in hEDS/HSD specifically, so we cannot break that down further here."
+          "The mechanism is the same one behind most hEDS-related structural issues: connective tissue that provides less consistent structural support, in this case in the abdominal wall, making it more prone to giving way under normal pressure. This study did not break down which specific hernia locations (umbilical, inguinal, incisional) are most common in hEDS/HSD, so the prevalence study alone cannot answer that."
+        ]
+      },
+      {
+        "heading": "What Happens After Repair",
+        "body": [
+          "A 2018 case series from a Belgian university hospital (Kroese et al., Hernia) followed 14 patients with Ehlers-Danlos syndrome who had elective open ventral hernia repair with mesh reinforcement between 2000 and 2017. Ten patients (71%) had an incisional hernia and four (29%) had a primary ventral hernia, which is at least a partial answer to the location question the prevalence study above couldn't address, even though it comes from a separate, much smaller group of patients.",
+          "Over a median follow-up of 50 months, one hernia recurred (a 7.1% recurrence rate) and three patients (21%) had a postoperative complication: two wound infections and one seroma. The authors are upfront that 14 patients is too small a group to establish a reliable recurrence rate for EDS specifically. What the numbers do suggest is that mesh repair is a workable approach in this population and wasn't followed by a wave of failures in this small group, which is useful context if a repair is being planned."
         ]
       }
     ],
-    "bridge_to_hub": "Hernias and connective tissue signs in hEDS/HSD",
+    "bridge_to_hub": "joint-instability-subluxations",
     "action_title": "What to do about it",
     "action_body": [
-      "A hernia itself needs a surgical or medical evaluation regardless of the cause - that does not change here. What is worth adding is context: if you have had more than one hernia, or a hernia recurred after repair, mentioning hypermobility or a suspected connective tissue disorder to your surgeon is reasonable, since it may affect how they think about repair approach and healing expectations, even though this specific study did not test surgical outcomes in this population."
+      "A hernia itself needs a surgical or medical evaluation regardless of the cause - that does not change here. What is worth adding is context: if you have had more than one hernia, or a hernia recurred after repair, mentioning hypermobility or a suspected connective tissue disorder to your surgeon is reasonable, since it may affect how they think about repair approach and healing expectations.",
+      "The case series below is small, but it is a reasonable thing to mention to a surgeon weighing repair options: mesh reinforcement did not fail unusually often in the EDS patients it followed, even though the sample is too small to treat that as a guarantee."
     ],
     "sources": [
       {
         "text": "Retrospective cross-sectional study, n=327 hEDS/HSD patients, American Journal of Medical Genetics Part A, 2023",
         "url": "https://onlinelibrary.wiley.com/doi/10.1002/ajmg.a.63426"
+      },
+      {
+        "text": "Kroese et al., 'Complications and recurrence rates of patients with Ehlers-Danlos syndrome undergoing ventral hernioplasty: a case series,' Hernia, 2018 (n=14)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6061067/"
       }
     ],
-    "published": "2026-09-17"
+    "published": "2026-09-17",
+    "last_updated": "2026-12-21",
+    "update_note": "Added a 2018 surgical case series (n=14) covering hernia location and repair outcomes, which the original prevalence study didn't address."
   },
   {
     "slug": "cold-discolored-hands-feet-raynauds-hypermobility",
