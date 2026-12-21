@@ -1,0 +1,54 @@
+[
+  {
+    "slug": "lipedema-hypermobility-connective-tissue-link",
+    "spoke_type": true,
+    "eyebrow": "Lipedema & hEDS/HSD",
+    "title": "Lipedema and Hypermobility: Is There a Real Link?",
+    "intro": [
+      "None of us writing this are doctors. This page collects what the published research says about lipedema alongside joint hypermobility, so you have something concrete to bring to a doctor.",
+      "Lipedema is a chronic condition that causes disproportionate, symmetrical fat buildup in the legs and sometimes the arms, along with tenderness, easy bruising, and swelling that doesn't improve with diet or exercise. It's usually treated as a fat and lymphatic problem in its own right. A 2025 study asked a more specific question: how often are the people who have it also hypermobile, and is that a coincidence?"
+    ],
+    "sections": [
+      {
+        "heading": "How Often Lipedema and Joint Hypermobility Overlap",
+        "body": [
+          "A 2025 cross-sectional study (Fiengo & Sbarbati, Journal of Clinical Medicine) surveyed people with lipedema and a comparison group with lymphedema, a related but distinct swelling condition, on a range of connective-tissue-related features: joint symptoms, movement history, and digestive, urogenital, and vascular complaints. Among the lipedema group, 44% reported current joint hypermobility, and 60% recalled having been hypermobile as children, well before any lipedema symptoms had started.",
+          "The lipedema group also reported significantly more connective-tissue-related motor symptoms and systemic complaints overall than the lymphedema comparison group, even though both conditions involve chronic limb swelling. The authors argue this supports lipedema and hypermobility spectrum disorders sharing some of the same underlying biology, most likely a form of connective tissue laxity that affects how fluid moves through and is held in tissue, rather than lipedema being purely a fat-distribution problem."
+        ],
+        "stats": [
+          {
+            "num": "44%",
+            "label": "of lipedema patients surveyed reported current joint hypermobility",
+            "source": "Fiengo & Sbarbati, Journal of Clinical Medicine, 2025"
+          },
+          {
+            "num": "60%",
+            "label": "recalled being hypermobile as children",
+            "source": "Fiengo & Sbarbati, Journal of Clinical Medicine, 2025"
+          }
+        ],
+        "stat_style": "row"
+      },
+      {
+        "heading": "What This Doesn't Prove",
+        "body": [
+          "This was an online survey of self-reported symptoms, not a clinical exam with a Beighton score administered by a trained examiner, and the authors did not report how many people with lipedema also met formal diagnostic criteria for hEDS or HSD specifically, only that they reported hypermobility-type features. A survey finding an overlap in self-reported symptoms is a reasonable basis for a doctor to look further, not a basis for assuming every case of lipedema has an underlying connective tissue disorder.",
+          "If you have lipedema and also notice joint pain, frequent sprains, or a history of being unusually flexible, that combination is worth mentioning to whoever is managing your lipedema care, since it may change which other issues get screened for alongside it."
+        ]
+      }
+    ],
+    "bridge_to_hub": "joint-instability-subluxations",
+    "action_title": "What to do about it",
+    "action_body": [
+      "If you've been diagnosed with lipedema and also have joint pain, a history of frequent sprains or subluxations, or a Beighton score that points to hypermobility, it's reasonable to raise both with a doctor together rather than treating them as unrelated. Whether that leads to a formal hEDS or HSD evaluation depends on your broader history, not on the lipedema diagnosis alone.",
+      "This research doesn't change how lipedema itself is managed, but it's a reasonable prompt to ask whether joint symptoms you've had alongside it deserve their own evaluation, especially if they haven't come up in lipedema-focused appointments before."
+    ],
+    "sources": [
+      {
+        "text": "Fiengo, E. & Sbarbati, A., 'Lipedema and Hypermobility Spectrum Disorders Sharing Pathophysiology: A Cross-Sectional Observational Study,' Journal of Clinical Medicine, 2025;14(20):7195",
+        "url": "https://doi.org/10.3390/jcm14207195"
+      }
+    ],
+    "published": "2026-12-21"
+  }
+]

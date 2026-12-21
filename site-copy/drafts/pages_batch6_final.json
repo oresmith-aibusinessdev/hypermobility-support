@@ -657,19 +657,41 @@
           "The study's own summary of this data was blunt: physiotherapy and painkillers were ineffective in most patients. That is a striking thing for a study to state directly, and it lines up with what the 'why don't my pain medications work' pattern reported elsewhere on this site actually looks like at scale - not a handful of unlucky cases, but the majority experience in a study of over 300 people.",
           "This does not mean these treatments are worthless or should not be tried - physiotherapy and NSAIDs remain reasonable first steps, and some people clearly do get relief. It does mean that if standard pain management has not worked well for you, you are not an outlier or doing something wrong; this study suggests you are actually the more typical case in this population, which may be useful context when advocating for further evaluation or different approaches rather than more of the same."
         ]
+      },
+      {
+        "heading": "A Second Study Breaks the Same Finding Down by Treatment",
+        "body": [
+          "A 2025 retrospective study from the Mayo Clinic EDS Clinic in Florida (Wilson et al., Mayo Clinic Proceedings: Innovations, Quality & Outcomes) came at this from a different angle. Instead of asking what people had tried, it tracked self-reported intake and outtake questionnaires on 17 named treatment modalities from 290 patients with hEDS or HSD seen between November 2019 and June 2023. The topline result lines up almost exactly with the Italian cohort above: fewer than 30% of patients reported improvement in hypermobility, joint, or muscle pain from any single modality on that list.",
+          "Breaking the results down by individual treatment, rather than reporting one overall number, surfaced two specific patterns. Exercise was the modality patients most often credited when they did report improvement, ahead of the other 16 options. Physical therapy's benefit showed up mainly in the HSD group rather than hEDS, which is worth raising directly with a physical therapist if your HSD or hEDS status is already documented. Neither finding proves the treatment caused the improvement; this is self-reported, retrospective data, the same limitation that applies to the Italian study above."
+        ],
+        "stats": [
+          {
+            "num": "<30%",
+            "label": "of hEDS/HSD patients reported improvement in hypermobility, joint, or muscle pain from any of 17 treatments tried",
+            "source": "Wilson et al., Mayo Clinic Proceedings: Innov Qual Outcomes, 2025 (n=290)"
+          }
+        ],
+        "stat_style": "single"
       }
     ],
     "action_title": "What to do with this",
     "action_body": [
-      "If physiotherapy and standard painkillers have not meaningfully helped your pain, this research supports raising that directly with a doctor rather than assuming you need to try harder with the same approach. It may be worth specifically discussing why central sensitization (covered elsewhere on this site) might make standard pain treatments less effective, and whether a referral to a pain specialist or a multidisciplinary approach makes sense given how common treatment-resistant pain appears to be in this population."
+      "If physiotherapy and standard painkillers have not meaningfully helped your pain, this research supports raising that directly with a doctor rather than assuming you need to try harder with the same approach. It may be worth specifically discussing why central sensitization (covered elsewhere on this site) might make standard pain treatments less effective, and whether a referral to a pain specialist or a multidisciplinary approach makes sense given how common treatment-resistant pain appears to be in this population.",
+      "The second study above adds one concrete lead worth asking about directly: if you have HSD rather than hEDS, physical therapy specifically may be more likely to help than it was for the hEDS patients in that study, which is a reasonable thing to bring up when a therapist is choosing an approach."
     ],
     "sources": [
       {
         "text": "Ritelli et al., 'Looking back and beyond the 2017 diagnostic criteria for hEDS,' American Journal of Medical Genetics Part A, 2023 (n=327)",
         "url": "https://onlinelibrary.wiley.com/doi/10.1002/ajmg.a.63426"
+      },
+      {
+        "text": "Wilson et al., 'Treatment Modalities, Pain Response, and Referrals for Hypermobile Ehlers-Danlos Syndrome and Hypermobility Spectrum Disorders: A Retrospective Study,' Mayo Clinic Proceedings: Innovations, Quality & Outcomes, 2025;9(6):100672 (n=290)",
+        "url": "https://www.mcpiqojournal.org/article/S2542-4548(25)00083-9/fulltext"
       }
     ],
-    "published": "2026-09-17"
+    "published": "2026-09-17",
+    "last_updated": "2026-12-21",
+    "update_note": "Added a 2025 Mayo Clinic study (n=290) that breaks the \"most treatments don't help\" finding down by individual treatment."
   },
   {
     "slug": "irritable-bowel-syndrome-ibs-hypermobility",

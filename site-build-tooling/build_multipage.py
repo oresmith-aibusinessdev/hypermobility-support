@@ -322,6 +322,7 @@ SPOKE_TO_HUB = {
     "shoulder-instability-dislocation-hypermobility": ["joint-instability-subluxations"],
     "rib-pain-slipping-rib-syndrome-hypermobility": ["joint-instability-subluxations"],
     "mast-cell-food-flushing-reactions-hypermobility": ["heds-pots-mcas-trifecta"],
+    "lipedema-hypermobility-connective-tissue-link": ["joint-instability-subluxations"],
 }
 
 def esc(s):
