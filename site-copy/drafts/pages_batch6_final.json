@@ -124,16 +124,22 @@
         "heading": "How Often Do Fibromyalgia and hEDS/HSD Co-Occur?",
         "body": [
           "A 2023 study out of an EDS clinic retrospectively examined intake data from 733 patients. Of those, 56.5% (414 people) were diagnosed with both hEDS/HSD and fibromyalgia, 23.8% (167 people) had hEDS/HSD alone, 13.3% (98 people) had fibromyalgia alone, and 7.4% (54 people) had neither diagnosis despite being seen at the clinic.",
-          "The important caveat: this is a clinic sample, meaning everyone in it was already being evaluated for hEDS/HSD at a specialty clinic. It tells you how often the two diagnoses overlap among people already in that pipeline, not what percentage of the general population with fibromyalgia also has hEDS/HSD, or vice versa. Still, a rate above one in two within this specific clinical population is a real, substantial finding."
+          "The important caveat: this is a clinic sample, meaning everyone in it was already being evaluated for hEDS/HSD at a specialty clinic. It tells you how often the two diagnoses overlap among people already in that pipeline, not what percentage of the general population with fibromyalgia also has hEDS/HSD, or vice versa. Still, a rate above one in two within this specific clinical population is a real, substantial finding.",
+          "That single-clinic figure lines up with a broader picture. A 2023 systematic review pooled eleven studies (nine case-control, two single-group) and found the overlap between hEDS/HSD and fibromyalgia ranged from 68% to 88.9% across those studies, consistent with the EDS-clinic figure above. When the same review looked at generalized joint hypermobility, a looser criterion than a formal hEDS/HSD diagnosis, alongside fibromyalgia, the reported overlap ranged much more widely: from 8.0% up to 64.2% depending on the study. That spread matters for reading any single number: how tightly a study defines hypermobility changes how much overlap it finds, so a headline percentage from one study shouldn't be treated as a fixed rate for everyone."
         ],
         "stats": [
           {
             "num": "56.5%",
             "label": "of 733 EDS clinic patients had both hEDS/HSD and fibromyalgia diagnoses",
             "source": "Fairweather et al., Frontiers in Medicine, 2023"
+          },
+          {
+            "num": "68-88.9%",
+            "label": "range of hEDS/HSD-plus-fibromyalgia overlap across 11 pooled studies",
+            "source": "Alsiri et al., Seminars in Arthritis and Rheumatism, 2023"
           }
         ],
-        "stat_style": "single"
+        "stat_style": "row"
       },
       {
         "heading": "What Actually Separates the Two Conditions?",
@@ -151,9 +157,15 @@
       {
         "text": "Fairweather et al., 'High overlap in patients diagnosed with hEDS or HSD with fibromyalgia and 40 self-reported symptoms and comorbidities,' Frontiers in Medicine, 2023 (n=733)",
         "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10166812/"
+      },
+      {
+        "text": "Alsiri, Alhadhoud, Alkatefi & Palmer, 'The concomitant diagnosis of fibromyalgia and connective tissue disorders: A systematic review,' Seminars in Arthritis and Rheumatism, 2023;58:152127 (11 studies pooled)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36462303/"
       }
     ],
-    "published": "2026-09-17"
+    "published": "2026-09-17",
+    "last_updated": "2026-12-28",
+    "update_note": "Added a 2023 systematic review pooling 11 studies on fibromyalgia/hypermobility overlap rates."
   },
   {
     "slug": "urinary-fecal-incontinence-hypermobility",
@@ -306,6 +318,15 @@
           }
         ],
         "stat_style": "single"
+      },
+      {
+        "heading": "A 2025 Review Adds Context on Quality of Life, and a Diagnostic Caution",
+        "body": [
+          "A 2025 narrative review in the Journal of Clinical Medicine pulled together 12 studies on respiratory symptoms in Ehlers-Danlos syndromes and generalized hypermobility spectrum disorder, organized around how those symptoms affect daily life rather than around diagnosis rates. It found a consistent pattern: dyspnea, wheeze, and reduced exercise tolerance showed up alongside increased fatigue, pain, anxiety, kinesiophobia (fear of movement), and deconditioning, which lines up with what the 2023 survey above found when it linked breathing complaints to anxiety and depression.",
+          "The review also flags a diagnostic trap worth knowing about: some noisy, asthma-like breathing in hEDS/HSD may actually be inducible laryngeal obstruction, a structural narrowing or collapse at the vocal cords rather than classic airway inflammation, which can be misdiagnosed and treated as asthma without improving. The review's authors are upfront that the underlying evidence here is still thin, mostly case reports and small cross-sectional or cohort studies rather than large trials, so this is a pattern worth asking about rather than a settled diagnosis to assume."
+        ],
+        "stats": [],
+        "stat_style": null
       }
     ],
     "action_title": "What to do with this",
@@ -320,11 +341,15 @@
       {
         "text": "Reina-Gutierrez et al., 'Assessment of functional respiratory complaints and related factors in people with hypermobile Ehlers-Danlos syndrome: Cross-sectional study,' Respiratory Medicine and Research, 2023",
         "url": "https://pubmed.ncbi.nlm.nih.gov/37209665/"
+      },
+      {
+        "text": "'Respiratory Manifestations and Their Physical, Psychological, and Social Impacts in Ehlers-Danlos Syndromes and Generalized Hypermobility Spectrum Disorders: A Narrative Review,' Journal of Clinical Medicine, 2025;14(12):4126 (12 studies reviewed)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12194458/"
       }
     ],
-    "last_updated": "2026-09-21",
+    "last_updated": "2026-12-28",
     "published": "2026-09-17",
-    "update_note": "Added a 2023 study on breathing complaints and their link to anxiety and depression in hEDS."
+    "update_note": "Added a 2025 narrative review on respiratory symptoms' quality-of-life impact and a laryngeal-obstruction/asthma misdiagnosis caution."
   },
   {
     "slug": "heart-valve-cardiac-signs-hypermobility",
