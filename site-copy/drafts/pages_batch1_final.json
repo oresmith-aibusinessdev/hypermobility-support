@@ -171,22 +171,29 @@
         "heading": "Core-Stability Physical Therapy for Spinal Instability",
         "body": [
           "Beyond that trial, the treatment approaches in use for hEDS-related back pain center on core-stability physical therapy using hypermobility-specific protocols: programs built with the understanding that a hypermobile spine needs muscular stabilization tailored differently than a typical low-back-pain program. Supportive bracing and ergonomic seating round out the practical side, reducing how much unsupported load the spine takes on during the hours most people spend sitting.",
-          "On seating and lumbar support specifically: the Cushion Lab Extra Dense Lumbar Pillow is a real, verified product designed by a physical therapist for multi-region support. For lower-cost general ergonomic support, products like ComfiLife and Everlasting Comfort lumbar cushions serve a similar function without the PT-design angle."
+          "On seating and lumbar support specifically: the Cushion Lab Extra Dense Lumbar Pillow is a real, verified product designed by a physical therapist for multi-region support. For lower-cost general ergonomic support, products like ComfiLife and Everlasting Comfort lumbar cushions serve a similar function without the PT-design angle.",
+          "A much larger hypermobility-specific trial adds real-world evidence for a related approach. Published in February 2026, it tested an 8-week online Pilates program against a waitlist in 420 people with symptomatic hypermobility (200 completed the Pilates arm, 220 were waitlisted). Pain, hypermobility-related function, body awareness, and fear of movement all improved more in the Pilates group, and the gains were still present at 6 months. The trial wasn't randomized, so people weren't assigned to groups by chance, and the researchers couldn't verify how closely participants actually followed the routine at home; the authors themselves describe the effect sizes as modest. Even with those limits, at 420 participants it's the largest controlled look yet at a structured movement program in people with hypermobility specifically, rather than in the general low-back-pain population."
         ],
-        "stats": [],
-        "stat_style": null
+        "stats": [
+          {
+            "num": "420",
+            "label": "people with symptomatic hypermobility in the largest controlled trial yet of a structured exercise program (online Pilates)",
+            "source": "Russek et al., Journal of Multidisciplinary Healthcare, 2026"
+          }
+        ],
+        "stat_style": "single"
       },
       {
         "heading": "Newer Approaches to Hypermobile Spinal Instability",
         "body": [
-          "Whole-body vibration (WBV) plates have real evidence behind them for chronic low back pain in the general population. A 2019 meta-analysis of 16 randomized controlled trials, and a separate 2019 RCT of 89 people, found WBV outperformed general exercise for reducing low back pain. That's a solid body of general-population evidence.",
+          "Whole-body vibration (WBV) plates have evidence behind them for chronic low back pain in the general population. A 2024 systematic review and meta-analysis identified 10 eligible randomized controlled trials and pooled 9 of them, finding that WBV exercise significantly reduced pain and disability, and improved balance and proprioception, compared with control conditions. That's a reasonably solid body of general-population evidence, built on a real systematic review rather than one isolated trial.",
           "What doesn't exist yet is hEDS-specific evidence for WBV. Nobody has run the trial that tests whether the same benefit holds in a population where the spine's underlying stability problem is different in kind: ligament laxity rather than the deconditioning or mechanical strain that shows up in typical low back pain. Extending the general-population result to hEDS/HSD is a reasonable, cautious hypothesis. It is not a proven one, and it shouldn't be presented as if it were."
         ],
         "stats": [
           {
-            "num": "89",
-            "label": "people in an RCT where WBV outperformed general exercise for low back pain (general population, not hEDS-specific)",
-            "source": "RCT, n=89, 2019"
+            "num": "9",
+            "label": "of 10 eligible RCTs pooled in a 2024 meta-analysis showing WBV improved pain and disability for chronic low back pain (general population, not hEDS-specific)",
+            "source": "Zafar et al., Journal of Clinical Medicine, 2024"
           }
         ],
         "stat_style": "single"
@@ -194,7 +201,7 @@
     ],
     "action_title": "What to do with this",
     "action_body": [
-      "If chronic back pain is part of your hEDS/HSD, a physical therapist experienced with hypermobility is the most direct next step. Ask specifically about lumbar spinal stabilization programs, since that's the approach with a positive trial behind it, even a small one. It's reasonable to mention the 2017 study by name and ask whether a similar protocol makes sense for you.",
+      "If chronic back pain is part of your hEDS/HSD, a physical therapist experienced with hypermobility is the most direct next step. Ask specifically about lumbar spinal stabilization programs, since that's the approach with a positive trial behind it, even a small one. It's reasonable to mention the 2017 study by name and ask whether a similar protocol makes sense for you. The 2026 online Pilates trial is also worth raising, since it's the largest hypermobility-specific movement study so far, even though its design and modest effect sizes mean it shouldn't be treated as a guaranteed fix.",
       "If whole-body vibration comes up as an option, it's worth asking your PT or doctor directly whether they think the general low-back-pain evidence applies to a hypermobile spine specifically, given that no hEDS-specific trial exists yet. That's a judgment call for a clinician who knows your case, not something to decide from a product page."
     ],
     "sources": [
@@ -203,15 +210,17 @@
         "url": "https://link.springer.com/article/10.1007/s00296-017-3713-6"
       },
       {
-        "text": "Meta-analysis of 16 RCTs, 2019: whole-body vibration for chronic low back pain, general population",
-        "url": "https://link.springer.com/article/10.1007/s00296-025-05964-7"
+        "text": "Zafar et al., 'Effect of Whole-Body Vibration Exercise on Pain, Disability, Balance, Proprioception, Functional Performance and Quality of Life in People with Non-Specific Chronic Low Back Pain: A Systematic Review and Meta-Analysis,' Journal of Clinical Medicine, 2024;13(6):1639 (10 RCTs identified, 9 pooled; general population, not hEDS-specific)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38541865/"
       },
       {
-        "text": "RCT, n=89, 2019: whole-body vibration vs. general exercise for low back pain, general population",
-        "url": null
+        "text": "Russek et al., 'An Online Pilates Program for People with Hypermobility: A Pragmatic Clinical Trial,' Journal of Multidisciplinary Healthcare, 2026;19 (n=420, non-randomized, 8-week online Pilates vs. waitlist)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41737369/"
       }
     ],
     "has_product": true,
-    "published": "2026-09-17"
+    "published": "2026-09-17",
+    "last_updated": "2026-12-28",
+    "update_note": "Replaced an unverifiable whole-body-vibration citation with a verified 2024 meta-analysis, and added a 2026 hypermobility-specific Pilates trial (n=420)."
   }
 ]

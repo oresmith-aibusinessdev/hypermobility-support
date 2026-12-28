@@ -1,0 +1,60 @@
+[
+  {
+    "slug": "lipedema-hypermobility-connection",
+    "spoke_type": true,
+    "eyebrow": "Connective Tissue & hEDS/HSD",
+    "title": "Lipedema and Hypermobility: Is There a Real Connection?",
+    "intro": [
+      "None of us writing this are doctors. This page collects what the published research actually says about lipedema and hypermobility, so you have something concrete to bring to a doctor.",
+      "Lipedema is a chronic condition causing disproportionate, often painful fat accumulation in the legs and sometimes the arms, usually sparing the hands and feet. It's frequently misdiagnosed as obesity or lymphedema. Two 2025 studies looked specifically at whether lipedema and hypermobility travel together, and if so, why."
+    ],
+    "sections": [
+      {
+        "heading": "How Often Do Lipedema and Hypermobility Overlap?",
+        "body": [
+          "A 2025 cross-sectional survey published in the Journal of Clinical Medicine asked people with lipedema about joint hypermobility and compared their answers to a lymphedema control group. Among the lipedema respondents, 44% reported current joint hypermobility and 60% recalled being hypermobile as children. The same group reported high rates of low muscle tone (55%) and exercise-induced fatigue (70%) in childhood, and digestive issues (50%) and thyroid disorders (24.4%) as adults.",
+          "This was a self-reported online survey, not a clinical exam with a Beighton score, so the figures are subject to recall bias and the kind of selection bias that comes with anyone choosing to fill out a survey about their condition. They don't establish that hypermobility causes lipedema or vice versa. What they do show is that, in this sample, hypermobility-type features were reported far more often by people with lipedema than you'd expect by chance, which is why the study's authors argue lipedema should be considered a systemic, connective-tissue-linked condition rather than purely a fat-distribution disorder."
+        ],
+        "stats": [
+          {
+            "num": "44%",
+            "label": "of surveyed lipedema patients reported current joint hypermobility",
+            "source": "Fiengo & Sbarbati, Journal of Clinical Medicine, 2025"
+          },
+          {
+            "num": "60%",
+            "label": "recalled being hypermobile as children",
+            "source": "Fiengo & Sbarbati, Journal of Clinical Medicine, 2025"
+          }
+        ],
+        "stat_style": "row"
+      },
+      {
+        "heading": "A Possible Physical Mechanism: Thicker Fascia",
+        "body": [
+          "A separate 2025 study in the Journal of Rare Diseases used ultrasound to directly measure fascia, the connective tissue layer wrapping muscles and fat, in 25 people with hEDS: 17 who also had Dercum disease or lipedema, and 8 who had hEDS alone. The group with a co-occurring fat disorder had significantly thicker deep and superficial fascia across every lower-limb site measured (ankle, shin, calf, and thigh) compared to the hEDS-only group. Superficial fascia at the thigh, for example, measured roughly three times thicker on average in the co-occurring group.",
+          "The study also found a moderate correlation between fascia thickness at the shin and immune-dysfunction symptom scores, and a separate moderate correlation between immune-dysfunction scores and a standard dysautonomia questionnaire (COMPASS-31). With only 25 participants split across two small groups, this is a preliminary finding, not a settled mechanism, and the authors found no significant correlation between fascia thickness and lipedema stage or severity specifically. It's a plausible physical reason fat and connective tissue disorders might cluster with hEDS, not proof of how that happens."
+        ],
+        "stats": [],
+        "stat_style": null
+      }
+    ],
+    "bridge_to_hub": "skin-fragility-easy-bruising",
+    "action_title": "What to do with this",
+    "action_body": [
+      "If you have hEDS/HSD and notice disproportionate, tender swelling in your legs that doesn't match your overall body weight, especially if it spares your hands and feet, it's worth asking a doctor about lipedema specifically rather than assuming it's ordinary weight gain or lymphedema. A lipedema diagnosis is still mostly clinical (based on exam and history), since there isn't yet a blood test or imaging marker that confirms it on its own.",
+      "If you already have a lipedema diagnosis and also have joint hypermobility, flexible skin, or other connective-tissue signs, mentioning that combination to your care team is reasonable. It won't change a lipedema diagnosis by itself, but it may be relevant context if a hypermobility evaluation hasn't happened yet."
+    ],
+    "sources": [
+      {
+        "text": "Fiengo & Sbarbati, 'Lipedema and Hypermobility Spectrum Disorders Sharing Pathophysiology: A Cross-Sectional Observational Study,' Journal of Clinical Medicine, 2025;14(20):7195",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12565064/"
+      },
+      {
+        "text": "Wang, Schubart, Wagner, Mills, Joyce & Francomano, 'Intersection between hypermobile Ehlers-Danlos syndrome and adipose disorders: investigating fascial remodeling with ultrasound imaging,' Journal of Rare Diseases, 2025;4(1):52 (n=25)",
+        "url": "https://doi.org/10.1007/s44162-025-00113-x"
+      }
+    ],
+    "published": "2026-12-28"
+  }
+]
